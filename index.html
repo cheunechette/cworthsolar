@@ -5,7 +5,7 @@
 <style>
 :root{--fg:#0F172A;--bg:#FFFFFF;--surf:#F8FAFC;--card:#FFFFFF;--line:#E2E8F0;--mut:#475569;--blue:#0284C7;--sky:#0EA5E9;--em:#059669;--amb:#B45309;--navy:#0F172A;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){--fg:#E2E8F0;--bg:#0B1220;--surf:#0F172A;--card:#111C31;--line:#1E2B45;--mut:#94A3B8;--blue:#38BDF8;--em:#34D399;--amb:#FBBF24;color-scheme:dark}}
-*{box-sizing:border-box}[hidden]{display:none!important}html{scroll-behavior:smooth;scroll-padding-top:calc(112px + env(safe-area-inset-top,0px))}
+*{box-sizing:border-box}[hidden]{display:none!important}html{scroll-behavior:smooth;scroll-padding-top:calc(150px + env(safe-area-inset-top,0px))}
 body{margin:0;font:16px/1.55 "Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--fg);font-variant-numeric:tabular-nums;padding-bottom:64px}
 a{color:var(--blue)}img{max-width:100%}
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
@@ -29,11 +29,11 @@ h2{font-size:clamp(24px,3.4vw,34px);margin:0 0 6px;letter-spacing:-.3px}.sub{col
 .reg{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:18px 0}.reg h4{margin:0 0 4px;color:var(--blue);font-size:14px}.reg span{font-size:14px;color:var(--mut)}
 .map{border-radius:10px;border:1px solid var(--line);width:100%;display:block}
 .filters{position:sticky;top:calc(56px + env(safe-area-inset-top,0px));z-index:15;background:var(--bg);border-bottom:1px solid var(--line)}
-.filters .wrap{display:flex;gap:8px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none}
+.filters .wrap{padding-top:10px;padding-bottom:10px}#filters{display:flex;gap:8px;overflow-x:auto;margin-top:8px;scrollbar-width:none}#sq{max-width:440px}
 .chip{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:7px 14px;font:600 13.5px inherit;font-family:inherit;white-space:nowrap;cursor:pointer}.chip[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(285px,1fr));gap:18px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
-.img{height:0;padding-bottom:75%;background:linear-gradient(135deg,#0F172A,#0284C7) 0 0/cover no-repeat;position:relative}
+.img{height:0;padding-bottom:75%;background:#fff;position:relative;cursor:pointer;border-bottom:1px solid var(--line)}.img img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:contain;padding:8px}
 .img i{position:absolute;left:8px;bottom:8px;background:rgba(15,23,42,.85);color:#fff;font:600 11.5px sans-serif;padding:3px 8px;border-radius:4px}
 .cb{padding:14px;display:flex;flex-direction:column;gap:9px;flex:1}.cb h3{margin:0;font-size:17px;line-height:1.25}
 .codes{font-size:13px;color:var(--blue);font-weight:600}.cb ul{margin:0;padding-left:18px;color:var(--mut);font-size:14px}
@@ -50,11 +50,17 @@ table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:8px 11px;
 form{display:grid;gap:10px;margin-top:14px}select,input,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--fg);font:inherit}
 footer{background:var(--navy);color:#94A3B8;padding:28px 0;font-size:14px}footer a{color:#7DD3FC}
 .dock{position:fixed;left:0;right:0;bottom:0;display:none;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom,0px));background:var(--navy);z-index:25}.dock .btn{flex:1;justify-content:center}
-@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.dock{display:flex}.hdrcall{display:none}}
+.add[aria-pressed=true]{background:var(--em);border-color:var(--em);color:#fff}
+.tray{position:fixed;left:0;right:0;bottom:0;z-index:24;background:var(--card);border-top:2px solid var(--blue);box-shadow:0 -6px 20px rgba(2,6,23,.25);padding:10px 0 calc(10px + env(safe-area-inset-bottom,0px))}.tray .wrap{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.tl{display:flex;gap:6px;flex-wrap:wrap;align-items:center;font-size:14px}.tp{background:var(--surf);border:1px solid var(--line);border-radius:999px;padding:2px 4px 2px 10px;font-size:12.5px}.tp button{border:0;background:none;color:var(--fg);cursor:pointer;font-size:16px}.ta{display:flex;gap:8px;flex-wrap:wrap}.btn[disabled]{opacity:.45;cursor:not-allowed}
+.pl{display:grid;grid-template-columns:1.1fr 1fr;gap:18px}.ap{display:grid;grid-template-columns:1fr 70px;gap:6px 10px;align-items:center;font-size:14px}.ap small{color:var(--mut)}.ap input{padding:6px}
+.res{background:var(--navy);color:#E2E8F0;border-radius:10px;padding:18px}.res h3{margin:0 0 8px;color:#fff}.res li{margin:6px 0}.res b{color:#7DD3FC}.res small{color:#94A3B8;display:block;margin-top:10px}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}.gal figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;cursor:pointer}.gal img{width:100%;height:190px;object-fit:cover;display:block}.gal figcaption{padding:8px 10px;font-size:13.5px;color:var(--mut)}
+@media(max-width:820px){.pl{grid-template-columns:1fr}.tray{bottom:calc(56px + env(safe-area-inset-bottom,0px));padding-bottom:10px}.hero .wrap{grid-template-columns:1fr}.dock{display:flex}.hdrcall{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 <header><div class="wrap bar"><div class="logo"><b>C</b>WORTH ENERGY</div>
-<nav aria-label="Sections"><a href="#about">About &amp; Presence</a><a href="#panels">Solar Panels</a><a href="#ci">Controllers &amp; Inverters</a><a href="#bat">Batteries &amp; Storage</a><a href="#sb">Street Lights &amp; Boxes</a><a href="#cases">Project Cases</a><a href="#contact">Contact</a></nav>
+<nav aria-label="Sections"><a href="#about">About &amp; Presence</a><a href="#panels">Solar Panels</a><a href="#ci">Controllers &amp; Inverters</a><a href="#bat">Batteries &amp; Storage</a><a href="#sb">Street Lights &amp; Boxes</a><a href="#planner">Plan Your System</a><a href="#cases">Project Cases</a><a href="#contact">Contact</a></nav>
 <a class="btn call hdrcall" data-call href="tel:+256795071771">📞 Call</a></div></header>
 
 <div class="hero"><div class="wrap"><div>
@@ -77,15 +83,16 @@ footer{background:var(--navy);color:#94A3B8;padding:28px 0;font-size:14px}footer
 <p class="sub" style="margin-top:12px">Web: <a href="https://www.cworth-energy.com" target="_blank" rel="noopener">www.cworth-energy.com</a> · <a href="https://cworth.en.alibaba.com" target="_blank" rel="noopener">cworth.en.alibaba.com</a></p>
 </div></section>
 
-<div class="filters"><div class="wrap" id="filters" role="group" aria-label="Filter products"></div></div>
+<div class="filters"><div class="wrap"><input id="sq" type="search" placeholder="Search model, kWh, voltage… e.g. 5kWh, 48V, CE-H6K" aria-label="Search products"><div id="filters" role="group" aria-label="Filter products"></div></div></div><div class="wrap"><p id="nores" class="sub" style="padding-top:16px" hidden>No products match that search. <a id="nwa" target="_blank" rel="noopener" href="#">Ask us on WhatsApp</a> and we will help you find the right model.</p></div>
 <section id="panels"><div class="wrap"><h2>Solar panels</h2><p class="sub">Mono TOPCon half-cut modules and a bifacial 650W panel. 12-year product warranty and 30-year linear power warranty.</p><div class="grid" data-cats="sol"></div></div></section>
 <section id="ci" class="alt"><div class="wrap"><h2>Controllers &amp; inverters</h2><p class="sub">MPPT charge controllers plus high-frequency and transformer-based pure sine wave inverters.</p><div class="grid" data-cats="mppt,inv"></div></div></section>
 <section id="bat"><div class="wrap"><h2>Batteries &amp; storage</h2><p class="sub">LiFePO4 packs in floor, wall and rack formats, plus deep-cycle silica gel batteries.</p><div class="grid" data-cats="bat"></div></div></section>
 <section id="sb" class="alt"><div class="wrap"><h2>Street lights, boxes &amp; all-in-one systems</h2><p class="sub">Integrated solar street lights, household protection boxes, an all-in-one 10KVA storage system and commercial high-voltage equipment.</p><div class="grid" data-cats="st,aio"></div></div></section>
 
+<section id="planner"><div class="wrap"><h2>Plan your system</h2><p class="sub">Tell us what you want to power. We suggest an inverter, battery bank and panels from the catalog, then you send the plan to our team on WhatsApp.</p><div class="pl"><div class="box"><div class="ap" id="ap"></div></div><div class="res" id="res" aria-live="polite"></div></div></div></section>
 <section id="cases"><div class="wrap"><h2>Project cases</h2><p class="sub">Installations from the catalog.</p>
 <div class="cases"><div class="box"><b>150kWh</b><h3>Off-grid &amp; high-voltage battery system</h3><p>Nigeria</p></div><div class="box"><b>24kW</b><h3>Energy storage system</h3><p>Inverters and gel batteries, Nigeria</p></div><div class="box"><b>60kWh</b><h3>Energy storage system</h3><p>Inverters and lithium batteries, Cameroon</p></div></div>
-<img class="map" id="caseImg" alt="Catalog project photos: battery cabinets, wall-mounted inverters, rooftop panels and solar street lights" loading="lazy">
+<div class="gal" id="gal"></div>
 <div class="pills" id="pills"></div></div></section>
 
 <section id="contact" class="alt"><div class="wrap"><h2>Contact &amp; quick inquiry</h2><p class="sub">Pick any way to reach us. Every product card also opens WhatsApp with the model already filled in.</p>
@@ -98,6 +105,7 @@ footer{background:var(--navy);color:#94A3B8;padding:28px 0;font-size:14px}footer
 
 <footer><div class="wrap">Guangdong Cworth Energy Technology Co., Ltd. · Guangzhou, China. Specifications are taken from the Cworth Product Catalog 2026 and may change; please confirm details before ordering.</div></footer>
 <div class="dock"><a class="btn wa" data-wa="gen" href="https://wa.me/256795071771?text=Hello%20Cworth%20Energy%2C%20I%20would%20like%20to%20ask%20about%20your%20solar%20and%20energy%20storage%20products." target="_blank" rel="noopener">WhatsApp</a><a class="btn call" data-call href="tel:+256795071771">📞 Call</a><a class="btn mail" data-mail="gen" href="mailto:kyeyuneemmanuel1@gmail.com?subject=Product%20inquiry&body=Hello%20Cworth%20Energy%2C%0A%0AI%20would%20like%20to%20ask%20about%20your%20products.%0A%0AFor%20a%20quick%20reply%2C%20message%20me%20on%20WhatsApp%3A%20https%3A%2F%2Fwa.me%2F256795071771%0A%0AThank%20you.">Email</a></div>
+<div id="tray" class="tray" hidden><div class="wrap"><div class="tl"><b><span id="tcount">0</span> in list</b><span id="tl"></span></div><div class="ta"><button class="btn" id="tc">Compare</button><a class="btn wa" id="tw" target="_blank" rel="noopener" href="#">WhatsApp list</a><a class="btn mail" id="tm" href="#">Email list</a><button class="btn" id="tx">Clear</button></div></div></div>
 <dialog id="dlg" aria-labelledby="dt"><div class="dh"><h3 id="dt"></h3><button class="btn" id="dx" aria-label="Close">Close</button></div><div class="db" id="dbody"></div></dialog>
 
 <script>
@@ -144,15 +152,16 @@ $("#mailTxt").innerHTML=`${C.email}<br>The email body includes a direct WhatsApp
 $("#telTxt").textContent=C.telDisplay+" – tap to open your dial pad.";
 const img=(el,p,pos)=>{if(PAGES[p]){el.style.backgroundImage=`url(${PAGES[p]})`;if(pos!==undefined){el.style.backgroundSize="200% auto";el.style.backgroundPosition=pos+"% 0"}}};
 if(PAGES[1]){const h=$("#heroShot");h.style.backgroundImage=`url(${PAGES[1]})`;h.style.backgroundSize="200% auto";h.style.backgroundPosition="100% 100%"}
-[["#mapImg",3],["#caseImg",23]].forEach(([s,p])=>{if(PAGES[p])$(s).src=PAGES[p];else $(s).remove()});
+[["#mapImg",3]].forEach(([s,p])=>{if(PAGES[p])$(s).src=PAGES[p];else $(s).remove()});
 const REG={"West Africa":"Nigeria, Ghana, Guinea, Mali, Liberia, Sierra Leone, Niger, Burkina Faso","East Africa":"Uganda, Tanzania","Central Africa":"Cameroon, Chad, Central African Republic, Republic of the Congo, DRC Congo","Middle East":"Lebanon"};
 $("#reg").innerHTML=Object.entries(REG).map(([k,v])=>`<div class="box"><h4>${k}</h4><span>${v}</span></div>`).join("");
 $("#pills").innerHTML="Nigeria,Cameroon,Chad,Ghana,Lebanon,Guinea,Uganda,Mali,Congo,Tanzania,Liberia,Sierra Leone,Niger".split(",").map(x=>`<span>${x}</span>`).join("");
 let cur="all";
 $("#filters").innerHTML=[["all","All"],...Object.entries(CATS)].map(([k,v])=>`<button class="chip" data-k="${k}" aria-pressed="${k==="all"}">${v}</button>`).join("");
-$$(".grid").forEach(g=>{const cs=g.dataset.cats.split(",");g.innerHTML=P.map((x,i)=>cs.includes(x.c)?`<article class="card" data-c="${x.c}"><div class="img" data-i="${i}"><i>Catalog p.${String(x.p+1).padStart(2,"0")}</i></div><div class="cb"><span class="tag">${CATS[x.c]}</span><h3>${x.n}</h3><div class="codes">${x.m.join(" · ")}</div><ul>${x.h.map(t=>`<li>${t}</li>`).join("")}</ul><div class="acts2"><a class="btn wa" target="_blank" rel="noopener" href="${wa(msg(x.n,x.m))}">WhatsApp</a><button class="btn" data-i="${i}">View specs</button></div></div></article>`:"").join("")});
-$$(".img").forEach(e=>{const x=P[e.dataset.i];img(e,x.p,(x.pos===undefined?0:x.pos));e.style.cursor="pointer"});
-function filt(k){cur=k;$$(".chip").forEach(c=>c.setAttribute("aria-pressed",c.dataset.k===k));$$(".card").forEach(c=>c.hidden=!(k==="all"||c.dataset.c===k));$$(".grid").forEach(g=>{const s=g.closest("section");s.hidden=![...g.children].some(c=>!c.hidden)})}
+$$(".grid").forEach(g=>{const cs=g.dataset.cats.split(",");g.innerHTML=P.map((x,i)=>cs.includes(x.c)?`<article class="card" data-c="${x.c}" data-n="${i}"><div class="img" data-i="${i}"><img src="assets/products/p${i}.webp" alt="${x.n} ${x.m.join(", ")}" loading="lazy" onerror="this.style.display='none'"></div><div class="cb"><span class="tag">${CATS[x.c]}</span><h3>${x.n}</h3><div class="codes">${x.m.join(" · ")}</div><ul>${x.h.map(t=>`<li>${t}</li>`).join("")}</ul><div class="acts2"><a class="btn wa" target="_blank" rel="noopener" href="${wa(msg(x.n,x.m))}">WhatsApp</a><button class="btn" data-i="${i}">View specs</button><button class="btn add" data-a="${i}" aria-pressed="false">＋ Add to list</button></div></div></article>`:"").join("")});
+let sq="";const IDX=P.map(x=>(x.n+" "+x.m.join(" ")+" "+x.h.join(" ")+" "+CATS[x.c]+" "+x.s.map(r=>r.join(" ")).join(" ")).toLowerCase());
+function filt(k){if(k)cur=k;$$(".chip").forEach(c=>c.setAttribute("aria-pressed",c.dataset.k===cur));const t=sq.toLowerCase().split(/\s+/).filter(Boolean);let n=0;$$(".card").forEach(c=>{const ok=(cur==="all"||c.dataset.c===cur)&&t.every(w=>IDX[c.dataset.n].indexOf(w)>-1);c.hidden=!ok;if(ok)n++});$$(".grid").forEach(g=>{g.closest("section").hidden=![...g.children].some(c=>!c.hidden)});$("#nores").hidden=n>0}
+$("#sq").oninput=e=>{sq=e.target.value;filt()};$("#nwa").href=wa("Hello Cworth Energy, I could not find a product when searching for: "+sq);
 $("#filters").onclick=e=>{const b=e.target.closest(".chip");if(b)filt(b.dataset.k)};
 const dlg=$("#dlg");
 function showSpec(i){const x=P[i],n=x.m.length;
@@ -170,4 +179,41 @@ const q=()=>{const x=P[$("#qp").value];return[x,$("#qm").value.trim()]};
 $("#qf").onsubmit=e=>{e.preventDefault();const[x,t]=q();open2(wa(msg(x.n,x.m)+(t?" "+t:"")))};
 $("#qe").onclick=()=>{const[x,t]=q();location.href=mail(x.n,x.m,t)};
 function open2(u){window.open(u,"_blank","noopener")}
+
+const mailRaw=(s,b)=>`mailto:${C.email}?subject=${encodeURIComponent(s)}&body=${encodeURIComponent(b+`\n\nFor a quick reply, message me on WhatsApp: https://wa.me/${C.whatsapp}\n\nThank you.`)}`;
+const SEL=[];
+const listMsg=()=>"Hello Cworth Energy, I would like information on these products:\n"+SEL.map((i,k)=>(k+1)+". "+P[i].n+" ("+P[i].m.join(" / ")+")").join("\n");
+function tray(){$("#tray").hidden=!SEL.length;$$(".add").forEach(b=>{const on=SEL.indexOf(+b.dataset.a)>-1;b.setAttribute("aria-pressed",on);b.textContent=on?"✓ In list":"＋ Add to list"});
+$("#tl").innerHTML=SEL.map(i=>`<span class="tp">${P[i].m[0]}${P[i].m.length>1?" +":""}<button data-r="${i}" aria-label="Remove ${P[i].n}">×</button></span>`).join("");$("#tcount").textContent=SEL.length;
+$("#tc").disabled=SEL.length<2||SEL.length>4;$("#tc").textContent=SEL.length>4?"Compare (max 4)":"Compare";
+if(SEL.length){$("#tw").href=wa(listMsg());$("#tm").href=mailRaw("Product inquiry (multiple items)",listMsg())}}
+document.addEventListener("click",e=>{const a=e.target.closest("[data-a]"),r=e.target.closest("[data-r]");
+if(a){const i=+a.dataset.a,k=SEL.indexOf(i);k>-1?SEL.splice(k,1):SEL.push(i);tray()}
+if(r){SEL.splice(SEL.indexOf(+r.dataset.r),1);tray()}});
+$("#tx").onclick=()=>{SEL.length=0;tray()};
+function show(t,html){$("#dt").textContent=t;$("#dbody").innerHTML=html;if(dlg.showModal){if(!dlg.open)dlg.showModal()}else dlg.setAttribute("open","")}
+$("#tc").onclick=()=>{const S=SEL.slice(0,4).map(i=>P[i]),lab=[];S.forEach(x=>x.s.forEach(r=>{if(lab.indexOf(r[0])<0)lab.push(r[0])}));
+const cnt=l=>S.filter(x=>x.s.some(r=>r[0]===l)).length;lab.sort((a,b)=>cnt(b)-cnt(a));
+const cell=(x,l)=>{const r=x.s.find(r=>r[0]===l);return r?(r.length===2?r[1]:r.slice(1).join(" / ")):"—"};
+show("Compare products",`<div class="tw"><table><thead><tr><th>Spec</th>${S.map(x=>`<th>${x.n}</th>`).join("")}</tr></thead><tbody><tr><td>Models</td>${S.map(x=>`<td>${x.m.join(" / ")}</td>`).join("")}</tr>${lab.map(l=>`<tr><td>${l}</td>${S.map(x=>`<td>${cell(x,l)}</td>`).join("")}</tr>`).join("")}</tbody></table></div><div class="mrow"><a class="btn wa" target="_blank" rel="noopener" href="${wa(listMsg())}">WhatsApp these products</a><a class="btn mail" href="${mailRaw("Product inquiry (multiple items)",listMsg())}">Email inquiry</a></div>`)};
+// project gallery
+const G=[["Off-grid and high-voltage battery system, 150kWh – Nigeria"],["24kW energy storage: inverters and gel batteries – Nigeria"],["60kWh energy storage: inverters and lithium batteries – Cameroon"],["Rooftop solar panel installation"],["Wall-mounted inverters with LiFePO4 batteries"],["Off-grid battery and inverter cabinet"]];
+$("#gal").innerHTML=G.map((g,i)=>`<figure data-g="${i+1}"><img src="assets/projects/g${i+1}.webp" alt="${g[0]}" loading="lazy"><figcaption>${g[0]}</figcaption></figure>`).join("");
+$("#gal").onclick=e=>{const f=e.target.closest("figure");if(f)show(G[f.dataset.g-1][0],`<img style="width:100%;border-radius:8px" src="assets/projects/g${f.dataset.g}.webp" alt="">`)};
+// system planner (indicative estimate)
+const AP=[["LED bulbs (10W)",10,5,6],["TV (80W)",80,5,1],["Fan (60W)",60,6,2],["Fridge (150W)",150,8,1],["Freezer (200W)",200,10,0],["Laptop (60W)",60,6,1],["Wi-Fi router (12W)",12,24,1],["Water pump (750W)",750,1,0],["Air conditioner 1HP (900W)",900,6,0],["Microwave (1000W)",1000,.3,0]];
+const INV=[["CE-H1.8K-ECO",1600,12,2000],["CE-H3.6K-ECO",3600,24,6000],["CE-H6K-ECO",6000,48,6200],["CE-H12K",12000,48,16000]];
+const BAT={12:[["CE-GCL-12100C",1],["CE-GCL-12200",2],["CE-GCL-12300",3.6]],24:[["CE-OBD-2503",3],["CE-LBD-24200C",5],["CE-OBD-2506",6],["CE-LBW-24300C",7.6]],48:[["CE-LBW-48100C",5],["CE-LBW-48200C",10],["CE-LBF-48300C",15],["CE-UBA-5116",16],["CE-LBC-48400",20]]};
+$("#ap").innerHTML=AP.map((a,i)=>`<label for="a${i}">${a[0]}<br><small>${a[2]} h/day</small></label><input id="a${i}" type="number" min="0" max="50" value="${a[3]}">`).join("")+`<label for="sun">Sun hours per day</label><input id="sun" type="number" min="3" max="7" step="0.5" value="5"><label for="days">Backup days (no sun)</label><input id="days" type="number" min="0.5" max="3" step="0.5" value="1">`;
+function plan(){let E=0,Pk=0,L=[];AP.forEach((a,i)=>{const q=+$("#a"+i).value||0;if(q>0){E+=q*a[1]*a[2];Pk+=q*a[1];L.push(q+"× "+a[0].replace(/ \(.*/,""))}});
+const sun=+$("#sun").value||5,days=+$("#days").value||1,R=$("#res");
+if(!E){R.innerHTML="<h3>Your suggested system</h3><p>Enter the quantity of each appliance to see a suggestion.</p>";return}
+const need=Pk*1.2;let n=1,v=INV.find(x=>x[1]>=need);if(!v){v=INV[3];n=Math.ceil(need/12000)}
+const kwh=E/1000*days/.72,lim=v[2]===12?4:6;let best=null;BAT[v[2]].forEach(b=>{const c=Math.ceil(kwh/b[1]);if(c<=lim){const w=c*b[1]-kwh;if(!best||w<best.w-.01||(Math.abs(w-best.w)<.01&&c<best.c))best={b:b,c:c,w:w}}});
+let big=false;if(!best){const b=BAT[v[2]][BAT[v[2]].length-1];best={b:b,c:Math.ceil(kwh/b[1])};big=true}
+const pn=Math.ceil(E/(sun*.75)/550),pvw=pn*550,over=pvw>v[3]*n;
+const sum=`${n}× ${v[0]}, ${best.c}× ${best.b[0]} (${(best.c*best.b[1]).toFixed(1)}kWh), ${pn}× CE-550W panels`;
+const m=`Hello Cworth Energy, I would like a quotation for a solar system.\nAppliances: ${L.join(", ")}.\nDaily use about ${(E/1000).toFixed(1)}kWh, peak load about ${Math.round(Pk)}W, ${days} backup day(s), ${sun} sun hours.\nSuggested: ${sum}.`;
+R.innerHTML=`<h3>Your suggested system</h3><ul><li>Daily use <b>${(E/1000).toFixed(1)} kWh</b>, peak load <b>${Math.round(Pk)} W</b></li><li>Inverter: <b>${n}× ${v[0]}</b> (${v[2]}V, ${v[1]}W each)</li><li>Battery: <b>${best.c}× ${best.b[0]}</b> = ${(best.c*best.b[1]).toFixed(1)} kWh</li><li>Solar: <b>${pn}× CE-550W</b> = ${(pvw/1000).toFixed(2)} kW</li></ul>${over?"<small>The array is above the inverter PV limit. Ask us about an MPPT controller or more parallel units.</small>":""}${big?"<small>This needs more than one battery bank. Our team will design it with you.</small>":""}<small>Indicative estimate only. Our team confirms the final design.</small><div class="mrow"><a class="btn wa" target="_blank" rel="noopener" href="${wa(m)}">Send this plan on WhatsApp</a><a class="btn" href="${mailRaw("Solar system quotation request",m)}">Email it</a></div>`}
+$("#ap").oninput=plan;plan();filt();tray();
 </script></body></html>
