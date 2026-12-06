@@ -94,7 +94,8 @@ var P=[
 {n:"TK-60W Solar Flood Light",c:"lb",s:"Solar panel (mono)|60W;Built-in lithium battery|256Wh;Luminous flux|7584lm;Package size|310×310×110mm;Warranty|5 years"},
 {n:"C2-C100W All-in-One Solar Street Light",c:"lb",s:"Solar panel (mono)|105W;Built-in lithium battery|560Wh;Luminous flux|21600lm;Package size|1507×405×158mm (2 pcs);Warranty|5 years"},
 {n:"E-BOX Household Electric Box",c:"lb",s:"Rated AC voltage|220V;Operating voltage range|80–300V;Rated current|63A;Gross weight|3.13kg;Size|360×210×100mm;Warranty|3 years"},
-{n:"Portable Power Generator 48V 16kWh",c:"lb",s:"Battery|48V 16kWh;Output|230VAC, 50Hz;Max PV input (MPPT)|120–450V, 27A + 27A;Net weight|163kg;Size|750×450×880mm;Warranty|8 years"}
+{n:"Portable Power Generator 48V 16kWh",c:"lb",s:"Battery|48V 16kWh;Output|230VAC, 50Hz;Max PV input (MPPT)|120–450V, 27A + 27A;Net weight|163kg;Size|750×450×880mm;Warranty|8 years"},
+{n:"CE-LBT-24100C 2.5kWh Lithium Battery",c:"bat",after:10,s:"Capacity|2.5kWh;Normal voltage|25.6V (24–28.8V);Normal output power|1536W;Max output power|2560W;Gross weight|32kg;Package size|510×385×195mm;Warranty|5 years"}
 ];
 var KW={pan:"solar panel module pv",ci:"inverter controller mppt hybrid charger",bat:"battery lithium lifepo4 gel storage",lb:"light lamp street flood box power generator"};
 function $(s){return document.querySelector(s)}function $$(s,r){return[].slice.call((r||document).querySelectorAll(s))}
@@ -103,7 +104,7 @@ function mailRaw(s,b){return"mailto:"+C.email+"?subject="+encodeURIComponent(s)+
 function esc(t){return String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;")}
 P.forEach(function(x,i){x.r=x.s.split(";").map(function(r){return r.split("|")});x.idx=(x.n+" "+KW[x.c]+" "+x.s.replace(/[|;]/g," ")).toLowerCase();
 var tip=x.r.slice(0,4).map(function(r){return"<div>"+esc(r[0])+": <b style='display:inline;margin:0'>"+esc(r[1])+"</b></div>"}).join("");
-$('.row[data-c="'+x.c+'"]').insertAdjacentHTML("beforeend",'<article class="card" tabindex="0" role="button" data-i="'+i+'" aria-label="'+esc(x.n)+' – view details"><div class="im"><img src="assets/products/p'+(i+1)+'.webp" alt="'+esc(x.n)+'" loading="lazy"><div class="tip">'+tip+'<b>Click for full details</b></div></div><h3>'+esc(x.n)+'</h3></article>')});
+var tgt=x.after!=null?$('.card[data-i="'+x.after+'"]'):$('.row[data-c="'+x.c+'"]');tgt.insertAdjacentHTML(x.after!=null?"afterend":"beforeend",'<article class="card" tabindex="0" role="button" data-i="'+i+'" aria-label="'+esc(x.n)+' – view details"><div class="im"><img src="assets/products/p'+(i+1)+'.webp" alt="'+esc(x.n)+'" loading="lazy"><div class="tip">'+tip+'<b>Click for full details</b></div></div><h3>'+esc(x.n)+'</h3></article>')});
 $$("[data-call]").forEach(function(a){a.href="tel:"+C.tel});
 $("#qp").innerHTML=P.map(function(x,i){return'<option value="'+i+'">'+esc(x.n)+'</option>'}).join("");
 function closeMenu(){$("#menu").hidden=true;$("#mb").setAttribute("aria-expanded","false")}
@@ -115,7 +116,8 @@ var k=e.target.closest("[data-ask]");if(k){e.preventDefault();var d=$("#dlg");d.
 var c=e.target.closest(".card");if(c){show(+c.dataset.i);return}
 if(e.target.id==="dlg")$("#dlg").close()});
 document.addEventListener("keydown",function(e){if(e.key==="Enter"&&e.target.classList&&e.target.classList.contains("card"))show(+e.target.dataset.i)});
-function show(i){var x=P[i];$("#dt").textContent=x.n;$("#dbody").innerHTML='<img src="assets/products/p'+(i+1)+'.webp" alt="'+esc(x.n)+'"><table>'+x.r.map(function(r){return"<tr><td>"+esc(r[0])+"</td><td>"+esc(r[1])+"</td></tr>"}).join("")+'</table><a class="btn call" href="#contact" data-ask="'+i+'">Ask about this product</a>';
+function pmsg(x){return"Hello Cworth Energy, I would like to ask about the "+x.n+". Please share more details."}
+function show(i){var x=P[i];$("#dt").textContent=x.n;$("#dbody").innerHTML='<img src="assets/products/p'+(i+1)+'.webp" alt="'+esc(x.n)+'"><table>'+x.r.map(function(r){return"<tr><td>"+esc(r[0])+"</td><td>"+esc(r[1])+"</td></tr>"}).join("")+'</table><div class="two" style="margin-top:6px"><a class="btn wa" target="_blank" rel="noopener" href="'+wa(pmsg(x))+'">Ask on WhatsApp</a><a class="btn mail" href="'+mailRaw("Product inquiry: "+x.n,pmsg(x))+'">Ask by email</a></div>';
 var d=$("#dlg");if(d.showModal){if(!d.open)d.showModal()}else d.setAttribute("open","")}
 $("#dx").onclick=function(){var d=$("#dlg");d.close?d.close():d.removeAttribute("open")};
 var lastQ="";function search(q){if(q===lastQ)return;lastQ=q;var t=q.toLowerCase().split(/\s+/).filter(Boolean),n=0,was=document.body.classList.contains("searching");document.body.classList.toggle("searching",t.length>0);
@@ -125,12 +127,12 @@ var rm=$("#rm");rm.hidden=!t.length;if(t.length){rm.innerHTML=(n?n+" result"+(n>
 ["input","keyup","change","search"].forEach(function(ev){$("#sq").addEventListener(ev,function(){search(this.value)})});
 $("#sf").onsubmit=function(e){e.preventDefault();search($("#sq").value);$("#sq").blur()};
 document.addEventListener("click",function(e){if(e.target.id==="cl"){$("#sq").value="";search("")}});
-function qmsg(){var x=P[$("#qp").value],t=$("#qm").value.trim();return"Hello Cworth Energy, I would like more information regarding the "+x.n+"."+(t?" "+t:"")}
+function qmsg(){var x=P[$("#qp").value],t=$("#qm").value.trim();return"Hello Cworth Energy, I would like to ask about the "+x.n+"."+(t?" "+t:" Please share more details.")}
 $("#qf").onsubmit=function(e){e.preventDefault();window.open(wa(qmsg()),"_blank")};
 $("#qe").onclick=function(){location.href=mailRaw("Product inquiry: "+P[$("#qp").value].n,qmsg())};
 var AP=[["LED bulbs (10W)",10,5,6],["TV (80W)",80,5,1],["Fan (60W)",60,6,2],["Fridge (150W)",150,8,1],["Freezer (200W)",200,10,0],["Laptop (60W)",60,6,1],["Wi-Fi router (12W)",12,24,1],["Water pump (750W)",750,1,0],["Air conditioner 1HP (900W)",900,6,0],["Microwave (1000W)",1000,.3,0]];
 var INV=[["CE-H1.8K",1500,12],["CE-H4K",4000,24],["CE-H6K-ECO",6000,48],["CE-H12K-TS5",12000,48]];
-var BAT={12:[["CE-GCL-12100",1.28],["CE-GCL-12200",2.56],["CE-GCL-12300",3.84]],24:[["CE-LBD-24200C",5]],48:[["CE-LBW-48100C",5],["CE-LBC-48200C",10],["CE-LBF-48300C",15],["CE-LBC-48400C",20]]};
+var BAT={12:[["CE-GCL-12100",1.28],["CE-GCL-12200",2.56],["CE-GCL-12300",3.84]],24:[["CE-LBT-24100C",2.5],["CE-LBD-24200C",5]],48:[["CE-LBW-48100C",5],["CE-LBC-48200C",10],["CE-LBF-48300C",15],["CE-LBC-48400C",20]]};
 $("#ap").innerHTML=AP.map(function(a,i){return'<label for="a'+i+'">'+a[0]+'<br><small>'+a[2]+' h/day</small></label><input id="a'+i+'" type="number" min="0" max="50" value="'+a[3]+'">'}).join("")+'<label for="sun">Sun hours per day</label><input id="sun" type="number" min="3" max="7" step="0.5" value="5"><label for="days">Backup days (no sun)</label><input id="days" type="number" min="0.5" max="3" step="0.5" value="1">';
 function plan(){var E=0,Pk=0,L=[],R=$("#res");AP.forEach(function(a,i){var q=+$("#a"+i).value||0;if(q>0){E+=q*a[1]*a[2];Pk+=q*a[1];L.push(q+"× "+a[0].replace(/ \(.*/,""))}});
 var sun=+$("#sun").value||5,days=+$("#days").value||1;
