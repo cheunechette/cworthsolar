@@ -1,239 +1,146 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Cworth Energy – Product Catalog 2026</title>
+<meta name="theme-color" content="#0080C1">
+<title>Cworth Energy – Solar Products Catalog</title>
 <style>
-:root{--fg:#0F172A;--bg:#EEF3F8;--surf:#F8FAFC;--card:#FFFFFF;--line:#E2E8F0;--mut:#475569;--blue:#0080C1;--sky:#38A9E5;--royal:#14309E;--blue-d:#0172B3;--em:#059669;--amb:#B45309;--navy:#0B1F4B;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--fg:#E2E8F0;--bg:#0B1220;--surf:#0F172A;--card:#111C31;--line:#1E2B45;--mut:#94A3B8;--blue:#38BDF8;--em:#34D399;--amb:#FBBF24;color-scheme:dark}}
-*{box-sizing:border-box}[hidden]{display:none!important}html{scroll-behavior:smooth;scroll-padding-top:calc(150px + env(safe-area-inset-top,0px))}
-body{margin:0;font:16px/1.55 "Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--fg);font-variant-numeric:tabular-nums;padding-bottom:64px}
-a{color:var(--blue)}img{max-width:100%}
-.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
-header{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff;padding-top:env(safe-area-inset-top,0px)}
-body::before{content:"";position:fixed;left:0;right:0;top:0;height:env(safe-area-inset-top,0px);background:var(--navy);z-index:30}
-.bar{display:flex;align-items:center;gap:18px;height:56px}
-.logo{font-weight:800;font-size:19px;letter-spacing:.2px;white-space:nowrap}.logo b{color:var(--sky);font-style:italic}
-nav{display:flex;gap:4px;overflow-x:auto;flex:1;scrollbar-width:none}nav a{color:#CBD5E1;text-decoration:none;padding:8px 10px;border-radius:6px;white-space:nowrap;font-size:14px}nav a:hover,nav a:focus-visible{background:#1E293B;color:#fff}
-.btn{display:inline-flex;align-items:center;gap:7px;padding:9px 14px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--fg);font:600 14px inherit;font-family:inherit;text-decoration:none;cursor:pointer}
-.btn:focus-visible,.chip:focus-visible,a:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
-.wa{background:#16A34A;border-color:#16A34A;color:#fff}.call{background:var(--blue);border-color:var(--blue);color:#fff}.mail{background:var(--navy);border-color:var(--navy);color:#fff}
-.hero{background:var(--navy);color:#fff}.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:32px;align-items:center;padding-top:48px;padding-bottom:48px}
-.hero h1{font-size:clamp(30px,5vw,52px);line-height:1.08;margin:0 0 14px;letter-spacing:-.5px}.hero p{color:#CBD5E1;max-width:52ch}
-.hero .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.shot{height:0;padding-bottom:75%;border-radius:12px;background:#1E293B 0 0/cover no-repeat;border:1px solid #334155}
-.stats{display:flex;gap:28px;margin-top:26px;flex-wrap:wrap}.stats div{border-left:3px solid var(--sky);padding-left:10px;font-size:13px;color:#CBD5E1}.stats b{display:block;font-size:24px;color:#fff}
-section{padding:56px 0}section.alt{background:var(--surf)}
-h2{font-size:clamp(24px,3.4vw,34px);margin:0 0 6px;letter-spacing:-.3px}.sub{color:var(--mut);margin:0 0 24px;max-width:70ch}
-.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}.box h3{margin:0 0 6px;font-size:16px}.box p,.box li{color:var(--mut);margin:0;font-size:14.5px}.box ul{margin:0;padding-left:18px}
-.reg{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:18px 0}.reg h4{margin:0 0 4px;color:var(--blue);font-size:14px}.reg span{font-size:14px;color:var(--mut)}
-.map{border-radius:10px;border:1px solid var(--line);width:100%;display:block}
-.filters{position:sticky;top:calc(56px + env(safe-area-inset-top,0px));z-index:15;background:var(--bg);border-bottom:1px solid var(--line)}
-.filters .wrap{padding-top:10px;padding-bottom:10px}#filters{display:flex;gap:8px;overflow-x:auto;margin-top:8px;scrollbar-width:none}#sq{max-width:440px}
-.chip{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:7px 14px;font:600 13.5px inherit;font-family:inherit;white-space:nowrap;cursor:pointer}.chip[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(285px,1fr));gap:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
-.img{height:0;padding-bottom:75%;background:#fff;position:relative;cursor:pointer;border-bottom:1px solid var(--line)}.img img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:contain;padding:8px}
-.img i{position:absolute;left:8px;bottom:8px;background:rgba(15,23,42,.85);color:#fff;font:600 11.5px sans-serif;padding:3px 8px;border-radius:4px}
-.cb{padding:14px;display:flex;flex-direction:column;gap:9px;flex:1}.cb h3{margin:0;font-size:17px;line-height:1.25}
-.codes{font-size:13px;color:var(--blue);font-weight:600}.cb ul{margin:0;padding-left:18px;color:var(--mut);font-size:14px}
-.acts2{display:flex;gap:8px;margin-top:auto;flex-wrap:wrap}.acts2 .btn{flex:1;justify-content:center;padding:9px 10px}
-.tag{font-size:12px;color:var(--em);font-weight:700}
-dialog{border:0;border-radius:12px;padding:0;width:min(980px,96vw);max-height:92vh;background:var(--bg);color:var(--fg)}dialog::backdrop{background:rgba(2,6,23,.7)}
-.dh{display:flex;justify-content:space-between;gap:12px;padding:16px 20px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:2}.dh h3{margin:0}
-.db{padding:16px 20px 22px}.tw{overflow-x:auto;border:1px solid var(--line);border-radius:8px}
-table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:8px 11px;border-bottom:1px solid var(--line);text-align:left}th{background:var(--navy);color:#fff;white-space:nowrap}td:first-child{font-weight:600;background:var(--surf);white-space:nowrap}
-.mrow{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.fig{margin-top:16px}.fig img{width:100%;border:1px solid var(--line);border-radius:8px}.fig small{color:var(--mut)}
-.cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-bottom:20px}.cases b{font-size:22px;color:var(--blue)}
-.pills{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.pills span{background:var(--card);border:1px solid var(--line);padding:5px 12px;border-radius:999px;font-size:13.5px}
-.ct{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}.ct .btn{width:100%;justify-content:center;margin-top:10px}
-form{display:grid;gap:10px;margin-top:14px}select,input,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--fg);font:inherit}
-footer{background:var(--navy);color:#94A3B8;padding:28px 0;font-size:14px}footer a{color:#7DD3FC}
-.dock{position:fixed;left:0;right:0;bottom:0;display:none;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom,0px));background:var(--navy);z-index:25}.dock .btn{flex:1;justify-content:center}
-.add[aria-pressed=true]{background:var(--em);border-color:var(--em);color:#fff}
-.tray{position:fixed;left:0;right:0;bottom:0;z-index:24;background:var(--card);border-top:2px solid var(--blue);box-shadow:0 -6px 20px rgba(2,6,23,.25);padding:10px 0 calc(10px + env(safe-area-inset-bottom,0px))}.tray .wrap{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
-.tl{display:flex;gap:6px;flex-wrap:wrap;align-items:center;font-size:14px}.tp{background:var(--surf);border:1px solid var(--line);border-radius:999px;padding:2px 4px 2px 10px;font-size:12.5px}.tp button{border:0;background:none;color:var(--fg);cursor:pointer;font-size:16px}.ta{display:flex;gap:8px;flex-wrap:wrap}.btn[disabled]{opacity:.45;cursor:not-allowed}
-.pl{display:grid;grid-template-columns:1.1fr 1fr;gap:18px}.ap{display:grid;grid-template-columns:1fr 70px;gap:6px 10px;align-items:center;font-size:14px}.ap small{color:var(--mut)}.ap input{padding:6px}
-.res{background:var(--navy);color:#E2E8F0;border-radius:10px;padding:18px}.res h3{margin:0 0 8px;color:#fff}.res li{margin:6px 0}.res b{color:#7DD3FC}.res small{color:#94A3B8;display:block;margin-top:10px}
-.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}.gal figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;cursor:pointer}.gal img{width:100%;height:190px;object-fit:cover;display:block}.gal figcaption{padding:8px 10px;font-size:13.5px;color:var(--mut)}
-@media(max-width:820px){.pl{grid-template-columns:1fr}.tray{bottom:calc(56px + env(safe-area-inset-bottom,0px));padding-bottom:10px}.hero .wrap{grid-template-columns:1fr}.dock{display:flex}.hdrcall{display:none}}
+:root{--fg:#1F2937;--bg:#EEF3F8;--card:#FFFFFF;--surf:#F4F7FB;--line:#E3EAF2;--mut:#5B6B7C;--blue:#0080C1;--blue-d:#0172B3;--royal:#14309E;--navy:#0B1F4B;--wa:#16A34A;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--fg:#E5EDF5;--bg:#0A1424;--card:#122038;--surf:#0F1B30;--line:#1F3050;--mut:#9FB0C4;--blue:#38A9E5;color-scheme:dark}}
+*{box-sizing:border-box}[hidden]{display:none!important}html{scroll-behavior:smooth}
+body{margin:0;font:15px/1.5 -apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--fg);padding-bottom:62px;padding-top:env(safe-area-inset-top,0px)}
+a{color:var(--blue)}img{max-width:100%}.wrap{max-width:1200px;margin:0 auto;padding:0 12px}
+header{position:sticky;top:0;z-index:30;background:var(--card);box-shadow:0 2px 6px rgba(15,23,42,.18)}
+.h1{display:flex;align-items:center;justify-content:space-between;padding:8px 0 4px}.logo img{height:30px;display:block;background:#fff;border-radius:4px;padding:2px 6px}.logo b{color:var(--blue)}
+.ib{width:42px;height:42px;border:0;border-radius:50%;background:none;font-size:22px;color:var(--fg);cursor:pointer;text-decoration:none;display:flex;align-items:center;justify-content:center}
+.sb{display:flex;padding:4px 0 10px}#sq{flex:1;min-width:0;border:1px solid var(--line);border-right:0;border-radius:22px 0 0 22px;background:var(--surf);color:var(--fg);padding:10px 16px;font:inherit;font-size:15px;outline:0}#sq:focus{border-color:var(--blue)}
+.go{border:0;background:var(--blue);color:#fff;border-radius:0 22px 22px 0;padding:0 18px;font-size:17px;cursor:pointer}
+#menu{position:absolute;left:0;right:0;top:100%;background:var(--card);box-shadow:0 8px 18px rgba(15,23,42,.25);max-height:75vh;overflow:auto}#menu .wrap{padding:0}
+#menu a{display:block;padding:14px 16px;color:var(--fg);text-decoration:none;border-bottom:1px solid var(--line);font-weight:600}#menu a:active,#menu a:hover{background:var(--surf);color:var(--blue)}#menu i{font-style:normal;margin-right:10px}
+.hero{margin:12px 0;background:linear-gradient(110deg,var(--blue),var(--royal));color:#fff;border-radius:10px;padding:18px 16px;display:flex;align-items:center;justify-content:space-between;overflow:hidden}
+.hero h1{margin:0 0 6px;font-size:clamp(22px,5vw,34px);line-height:1.1}.hero p{margin:0 0 12px;font-size:14px;opacity:.95;max-width:42ch}.btn{display:inline-block;border:0;border-radius:6px;padding:10px 16px;font:700 14px inherit;font-family:inherit;text-decoration:none;cursor:pointer;color:#fff;background:var(--blue);text-align:center}
+.hero .btn{background:#fff;color:var(--royal)}.ht{display:flex}.ht img{width:84px;height:84px;margin-left:8px;border-radius:10px;background:#fff;object-fit:contain}
+.cat{margin:12px 0;background:var(--card);border-radius:10px;overflow:hidden;scroll-margin-top:120px}
+.ch{display:flex;align-items:center;justify-content:space-between;background:var(--blue);color:#fff;padding:10px 12px}.ch h2{margin:0;font-size:16px}.all{border:0;background:none;color:#fff;font:600 13px inherit;cursor:pointer}
+.row{display:flex;overflow-x:auto;padding:10px 4px 10px 10px;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;scrollbar-width:none}.row::-webkit-scrollbar{display:none}
+.card{flex:0 0 150px;margin-right:8px;scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden;cursor:pointer;outline:0}.card:focus{border-color:var(--blue)}
+.im{position:relative;height:0;padding-bottom:100%;background:#fff}.im img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:contain;padding:8px}
+.card h3{margin:0;padding:8px 10px 12px;font-size:13.5px;font-weight:500;line-height:1.3;max-height:3.4em;overflow:hidden;box-sizing:content-box}
+.tip{position:absolute;left:0;right:0;top:0;bottom:0;background:rgba(0,128,193,.96);color:#fff;padding:10px;font-size:12px;opacity:0;pointer-events:none;transition:opacity .15s;overflow:hidden}.tip div{margin-bottom:3px}.tip b{display:block;margin-top:6px;font-size:11.5px;opacity:.9}
+@media(hover:hover){.card:hover .tip,.card:focus .tip{opacity:1}}@media(hover:none){.tip{display:none}}
+.cat.open .row{display:grid;grid-template-columns:1fr 1fr;grid-gap:8px;overflow:visible;padding-right:10px}.cat.open .card{margin:0}
+.searching .row{display:grid;grid-template-columns:1fr 1fr;grid-gap:8px;overflow:visible;padding-right:10px}.searching .card{margin:0}.searching .all,.searching .hero,.searching .more{display:none}
+#rm{margin:12px 2px;font-size:14px;color:var(--mut)}#rm button{border:0;background:none;color:var(--blue);font:600 14px inherit;cursor:pointer}
+.box{background:var(--card);border-radius:10px;padding:16px;margin:12px 0;scroll-margin-top:120px}.box h2{margin:0 0 6px;font-size:18px}.box h3{margin:0 0 4px;font-size:15px}.box p{margin:0 0 8px;color:var(--mut);font-size:14.5px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));grid-gap:10px}.cols>div{background:var(--surf);border-radius:8px;padding:12px}
+.ap{display:grid;grid-template-columns:1fr 64px;grid-gap:8px 10px;align-items:center;font-size:14px}.ap small{color:var(--mut)}input,select,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid var(--line);background:var(--surf);color:var(--fg);font:inherit}
+.res{background:var(--navy);color:#E2E8F0;border-radius:10px;padding:16px;margin-top:12px}.res h3{margin:0 0 6px;color:#fff}.res li{margin:5px 0}.res b{color:#7DD3FC}.res small{display:block;color:#9FB0C4;margin-top:8px}.pl{display:grid;grid-template-columns:1fr;grid-gap:12px}
+.ct{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));grid-gap:10px}.ct>div{background:var(--surf);border-radius:8px;padding:12px}.ct .btn{display:block;margin-top:8px}.wa{background:var(--wa)}.mail{background:var(--navy)}.call{background:var(--blue)}
+form.q{margin-top:12px;display:grid;grid-gap:8px}.two{display:flex}.two .btn{flex:1;margin-right:8px}
+footer{padding:20px 12px;text-align:center;color:var(--mut);font-size:13px}
+.dock{position:fixed;left:0;right:0;bottom:0;display:flex;padding:8px 8px calc(8px + env(safe-area-inset-bottom,0px));background:var(--navy);z-index:25}.dock .btn{flex:1;margin:0 4px;padding:10px 4px}
+dialog{border:0;border-radius:12px;padding:0;width:min(560px,96vw);max-height:90vh;background:var(--card);color:var(--fg)}dialog::backdrop{background:rgba(2,6,23,.65)}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--card)}.dh b{font-size:15px;padding-right:10px}.dh button{border:0;background:var(--surf);color:var(--fg);width:34px;height:34px;border-radius:50%;font-size:16px;cursor:pointer;flex:none}
+.db{padding:12px 16px 20px}.db img{display:block;margin:0 auto;width:260px;max-width:100%;background:#fff;border-radius:8px}table{border-collapse:collapse;width:100%;font-size:14px;margin:12px 0}td{padding:8px 4px;border-bottom:1px solid var(--line);vertical-align:top}td:first-child{color:var(--mut);width:48%}td:last-child{font-weight:600}
+@media(max-width:700px){.ht img+img{display:none}.dock .mail{background:#1E3A8A}dialog{width:100%;max-width:100%;margin:auto 0 0;border-radius:16px 16px 0 0}}
+@media(min-width:700px){body{padding-bottom:0}.dock{display:none}.row,.cat.open .row{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));grid-gap:10px;overflow:visible;padding:12px}.card,.cat.open .card{margin:0}.all{display:none}.pl{grid-template-columns:1.1fr 1fr}.ht img{width:110px;height:110px}.hero{padding:26px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-
-section{padding:36px 0}.sec{padding:0}
-body::before{background:var(--card)}header{background:var(--card);color:var(--fg);box-shadow:0 2px 6px rgba(15,23,42,.14)}
-.top{background:var(--royal);color:#fff;font-size:13px}.top .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}.top a{color:#fff}
-.hd{display:flex;align-items:center;gap:14px;padding-top:9px;padding-bottom:9px}.logo img{height:34px;display:block;background:#fff;border-radius:4px;padding:2px 6px}.logo b{color:var(--blue)}
-.sbox{flex:1;display:flex;max-width:680px}#sq{flex:1;min-width:0;border:1px solid var(--line);border-right:0;border-radius:6px 0 0 6px;padding:11px 14px;background:var(--surf);color:var(--fg);font:inherit}.go{border:0;background:var(--blue);color:#fff;font:700 14px inherit;padding:0 20px;border-radius:0 6px 6px 0;cursor:pointer}
-.hr{display:flex;gap:8px;margin-left:auto}.hr b{background:var(--blue);color:#fff;border-radius:999px;padding:0 8px;margin-left:4px}
-.nv{background:var(--blue)}.nv nav{display:flex;overflow-x:auto;scrollbar-width:none}.nv a{color:#fff;padding:10px 14px;text-decoration:none;font-size:14px;font-weight:600;white-space:nowrap}.nv a:hover{background:var(--blue-d)}
-.shop{display:grid;grid-template-columns:220px 1fr;gap:14px;padding-top:14px;align-items:start}
-aside{position:sticky;top:78px;background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden}aside h4{margin:0;padding:12px 14px;font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.6px;border-bottom:1px solid var(--line)}
-#filters{display:flex;flex-direction:column;margin:0;overflow:visible}.chip{text-align:left;border:0;border-bottom:1px solid var(--line);border-radius:0;background:none;padding:11px 14px;font:600 14px inherit}.chip[aria-pressed=true]{background:var(--surf);color:var(--blue);box-shadow:inset 4px 0 0 var(--blue)}
-.hb{display:grid;grid-template-columns:2fr 1fr;gap:12px}.ban{background:linear-gradient(110deg,var(--blue),var(--royal));color:#fff;border-radius:6px;padding:24px;display:grid;grid-template-columns:1.1fr 1fr;gap:8px;align-items:center;min-height:230px;overflow:hidden}.ban h1{font-size:clamp(24px,3.2vw,36px);line-height:1.1;margin:0 0 8px}.ban p{margin:0 0 14px}
-.pics{display:flex}.pics img{width:50%;height:auto;filter:drop-shadow(0 8px 10px rgba(0,0,0,.35))}.pro{display:grid;gap:12px}.pc{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px;font-size:14px;color:var(--mut)}.pc b{color:var(--fg)}
-.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:10px;margin:12px 0}.tile{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:10px 4px;font:600 13px inherit;color:var(--fg);cursor:pointer}.tile span{display:block;font-size:24px}.tile:hover{border-color:var(--blue)}
-.sec{margin:14px 0;background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden}.sec>h2{margin:0;background:var(--blue);color:#fff;padding:10px 14px;font-size:17px;letter-spacing:0}.sec .sub{padding:8px 14px 0;margin:0;font-size:13.5px}.sec .grid{padding:12px;gap:10px;grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
-.card{border-radius:6px}.card:hover{box-shadow:0 4px 14px rgba(15,23,42,.2)}.cb{padding:10px;gap:6px}.cb h3{font-size:14px;font-weight:600}.codes{font-size:12px;color:var(--mut);font-weight:400}.cb ul{font-size:12.5px;padding-left:16px}
-.price{font-size:19px;font-weight:800}.price small{font-size:12px;font-weight:600;color:var(--mut)}.rq{font-size:14px;color:var(--blue);font-weight:700}
-.acts2{gap:6px}.acts2 .btn{flex:1 1 45%;padding:8px 6px;font-size:13px}.acts2 .wa{flex-basis:100%;padding:10px}
-@media(max-width:900px){.shop{grid-template-columns:1fr}aside{top:calc(104px + env(safe-area-inset-top,0px));z-index:15;border-radius:0}aside h4{display:none}#filters{flex-direction:row;overflow-x:auto;scrollbar-width:none}.chip{white-space:nowrap;border:1px solid var(--line);border-radius:999px;margin:7px 4px}.hb,.ban{grid-template-columns:1fr}.hd{flex-wrap:wrap;gap:8px}.sbox{order:3;flex-basis:100%;max-width:none}.hr .btn{white-space:nowrap}.top .wrap span:first-child{display:none}.chip[aria-pressed=true]{background:var(--blue);color:#fff;box-shadow:none;border-color:var(--blue)}.pics{display:none}.hr .btn:first-child{display:none}}
-</style></head><body>
-<div class="top"><div class="wrap"><span>Cworth Energy · One-stop off-grid solar solutions</span><span>Call to order: <a data-call href="tel:+256795071771">+256 795 071 771</a></span></div></div>
-<header><div class="wrap hd"><a class="logo" href="#shop"><img src="assets/logo.png" alt="Cworth Energy" onerror="this.outerHTML='<b>CWORTH ENERGY</b>'"></a><div class="sbox"><input id="sq" type="search" placeholder="Search model, kWh, voltage… e.g. 5kWh, 48V, CE-H6K" aria-label="Search products"><button class="go" type="button" data-go="all">Search</button></div><div class="hr"><a class="btn call" data-call href="tel:+256795071771">📞 Call</a><span class="btn">My list <b id="hc">0</b></span></div></div></header>
-<div class="nv"><div class="wrap"><nav aria-label="Sections"><a href="#about">About &amp; Presence</a><a href="#panels">Solar Panels</a><a href="#ci">Controllers &amp; Inverters</a><a href="#bat">Batteries &amp; Storage</a><a href="#sb">Street Lights &amp; Boxes</a><a href="#planner">Plan Your System</a><a href="#cases">Project Cases</a><a href="#contact">Contact</a></nav></div></div>
-<main class="wrap shop" id="shop"><aside><h4>Categories</h4><div id="filters" role="group" aria-label="Filter products"></div></aside><div>
-<div class="hb"><div class="ban"><div><h1>Solar helps you cook!</h1><p>Cworth Energy, your best choice for solar panels, inverters and lithium batteries.</p><a class="btn wa" data-wa="gen" href="https://wa.me/256795071771?text=Hello%20Cworth%20Energy%2C%20I%20would%20like%20to%20ask%20about%20your%20solar%20and%20energy%20storage%20products." target="_blank" rel="noopener">Order on WhatsApp</a></div><div class="pics"><img src="assets/products/p5.webp" alt=""><img src="assets/products/p9.webp" alt=""></div></div>
-<div class="pro"><div class="pc"><b>Call to order</b><br><a data-call href="tel:+256795071771">0795071771</a></div><div class="pc"><b>Not sure what to buy?</b><br><a href="#planner">Plan your system</a> and send it to us.</div></div></div>
-<div class="tiles"><button class="tile" data-go="sol"><span>☀️</span>Solar panels</button><button class="tile" data-go="inv"><span>🔌</span>Inverters</button><button class="tile" data-go="mppt"><span>⚡</span>MPPT</button><button class="tile" data-go="bat"><span>🔋</span>Batteries</button><button class="tile" data-go="st"><span>💡</span>Street lights</button><button class="tile" data-go="aio"><span>📦</span>Systems & boxes</button></div>
-<p id="nores" class="sub" style="padding:8px 2px" hidden>No products match that search. <a id="nwa" target="_blank" rel="noopener" href="#">Ask us on WhatsApp</a> and we will help you find the right model.</p>
-<section class="sec" id="panels"><h2>Solar panels</h2><p class="sub">Mono TOPCon half-cut modules and a bifacial 650W panel.</p><div class="grid" data-cats="sol"></div></section>
-<section class="sec" id="ci"><h2>Controllers &amp; inverters</h2><p class="sub">MPPT charge controllers plus high-frequency and transformer-based pure sine wave inverters.</p><div class="grid" data-cats="mppt,inv"></div></section>
-<section class="sec" id="bat"><h2>Batteries &amp; storage</h2><p class="sub">LiFePO4 packs in floor, wall and rack formats, plus deep-cycle gel batteries.</p><div class="grid" data-cats="bat"></div></section>
-<section class="sec" id="sb"><h2>Street lights, boxes &amp; systems</h2><p class="sub">Solar street lights, protection boxes, an all-in-one 16kWh system and commercial high-voltage equipment.</p><div class="grid" data-cats="st,aio"></div></section>
-</div></main>
-<section id="about"><div class="wrap">
-<h2>About &amp; global presence</h2>
-<p class="sub">Over 10 years manufacturing one-stop off-grid solar system solutions. Headquarters and R&amp;D center: 206, Building 2, Yufeng Plaza, Baiyun District, Guangzhou.</p>
-<div class="cols">
-<div class="box"><h3>Vision</h3><p>To be a global company that continues to create value.</p></div>
-<div class="box"><h3>Mission</h3><p>Continuous innovation to meet users’ new energy power needs.</p></div>
-<div class="box"><h3>Values</h3><ul><li>Refuse speculation; remember the original intention</li><li>Solve problems; improve through experience</li><li>Teamwork cooperation; high standards</li></ul></div>
-<div class="box"><h3>Guiding ideology</h3><p><i>Product is the root, Enterprise is the tree, Brand is the shadow.</i></p></div></div>
-<div class="reg" id="reg"></div>
-<p class="sub" style="margin-top:12px">Web: <a href="https://www.cworth-energy.com" target="_blank" rel="noopener">www.cworth-energy.com</a> · <a href="https://cworth.en.alibaba.com" target="_blank" rel="noopener">cworth.en.alibaba.com</a></p>
-</div></section>
-
-<section id="planner"><div class="wrap"><h2>Plan your system</h2><p class="sub">Tell us what you want to power. We suggest an inverter, battery bank and panels from the catalog, then you send the plan to our team on WhatsApp.</p><div class="pl"><div class="box"><div class="ap" id="ap"></div></div><div class="res" id="res" aria-live="polite"></div></div></div></section>
-<section id="cases"><div class="wrap"><h2>Project cases</h2><p class="sub">Installations from the catalog.</p>
-<div class="cases"><div class="box"><b>150kWh</b><h3>Off-grid &amp; high-voltage battery system</h3><p>Nigeria</p></div><div class="box"><b>24kW</b><h3>Energy storage system</h3><p>Inverters and gel batteries, Nigeria</p></div><div class="box"><b>60kWh</b><h3>Energy storage system</h3><p>Inverters and lithium batteries, Cameroon</p></div></div>
-<div class="gal" id="gal"></div>
-<div class="pills" id="pills"></div></div></section>
-
-<section id="contact" class="alt"><div class="wrap"><h2>Contact &amp; quick inquiry</h2><p class="sub">Pick any way to reach us. Every product card also opens WhatsApp with the model already filled in.</p>
-<div class="ct">
-<div class="box"><h3>WhatsApp direct chat</h3><p id="waTxt"></p><a class="btn wa" data-wa="gen" href="https://wa.me/256795071771?text=Hello%20Cworth%20Energy%2C%20I%20would%20like%20to%20ask%20about%20your%20solar%20and%20energy%20storage%20products." target="_blank" rel="noopener">Chat on WhatsApp</a></div>
-<div class="box"><h3>Email inquiry</h3><p id="mailTxt"></p><a class="btn mail" data-mail="gen" href="mailto:kyeyuneemmanuel1@gmail.com?subject=Product%20inquiry&body=Hello%20Cworth%20Energy%2C%0A%0AI%20would%20like%20to%20ask%20about%20your%20products.%0A%0AFor%20a%20quick%20reply%2C%20message%20me%20on%20WhatsApp%3A%20https%3A%2F%2Fwa.me%2F256795071771%0A%0AThank%20you.">Send email</a><a class="btn wa" data-wa="gen" href="https://wa.me/256795071771?text=Hello%20Cworth%20Energy%2C%20I%20would%20like%20to%20ask%20about%20your%20solar%20and%20energy%20storage%20products." target="_blank" rel="noopener">Or WhatsApp directly</a></div>
-<div class="box"><h3>Phone</h3><p id="telTxt"></p><a class="btn call" data-call href="tel:+256795071771">📞 Open dial pad</a></div><div class="box"><h3>Our branches</h3><p>Call the branch nearest you.</p><div id="br" style="display:grid;gap:8px;margin-top:10px"></div></div></div>
-<div class="box" style="margin-top:16px"><h3>Quick inquiry generator</h3><form id="qf"><select id="qp" aria-label="Product"></select><textarea id="qm" rows="2" aria-label="Extra details" placeholder="Quantity, location, system size (optional)"></textarea>
-<div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn wa" type="submit">Send via WhatsApp</button><button class="btn mail" type="button" id="qe">Send via email</button></div></form></div></div></section>
-
-<footer><div class="wrap">Guangdong Cworth Energy Technology Co., Ltd. · Guangzhou, China. Specifications are taken from the Cworth Product Catalog 2026 and may change; please confirm details before ordering.</div></footer>
-<div class="dock"><a class="btn wa" data-wa="gen" href="https://wa.me/256795071771?text=Hello%20Cworth%20Energy%2C%20I%20would%20like%20to%20ask%20about%20your%20solar%20and%20energy%20storage%20products." target="_blank" rel="noopener">WhatsApp</a><a class="btn call" data-call href="tel:+256795071771">📞 Call</a><a class="btn mail" data-mail="gen" href="mailto:kyeyuneemmanuel1@gmail.com?subject=Product%20inquiry&body=Hello%20Cworth%20Energy%2C%0A%0AI%20would%20like%20to%20ask%20about%20your%20products.%0A%0AFor%20a%20quick%20reply%2C%20message%20me%20on%20WhatsApp%3A%20https%3A%2F%2Fwa.me%2F256795071771%0A%0AThank%20you.">Email</a></div>
-<div id="tray" class="tray" hidden><div class="wrap"><div class="tl"><b><span id="tcount">0</span> in list</b><span id="tl"></span></div><div class="ta"><button class="btn" id="tc">Compare</button><a class="btn wa" id="tw" target="_blank" rel="noopener" href="#">WhatsApp list</a><a class="btn mail" id="tm" href="#">Email list</a><button class="btn" id="tx">Clear</button></div></div></div>
-<dialog id="dlg" aria-labelledby="dt"><div class="dh"><h3 id="dt"></h3><button class="btn" id="dx" aria-label="Close">Close</button></div><div class="db" id="dbody"></div></dialog>
-
+</style></head><body id="top">
+<header><div class="wrap"><div class="h1"><button class="ib" id="mb" aria-label="Open categories menu" aria-expanded="false">☰</button><a class="logo" href="#top"><img src="assets/logo.png" alt="Cworth Energy" onerror="this.outerHTML='<b>CWORTH ENERGY</b>'"></a><a class="ib" data-call href="tel:+256795071771" aria-label="Call us">📞</a></div>
+<form class="sb" id="sf" role="search" action="#"><input id="sq" type="search" enterkeyhint="search" autocomplete="off" placeholder="Search products, e.g. inverter, 5kWh, 48V" aria-label="Search products"><button class="go" type="submit" aria-label="Search">🔍</button></form></div>
+<nav id="menu" hidden aria-label="Categories"><div class="wrap"><a href="#panels" data-jump><i>☀️</i>Solar Panels</a><a href="#ci" data-jump><i>🔌</i>Inverters &amp; Controllers</a><a href="#bat" data-jump><i>🔋</i>Batteries &amp; Storage</a><a href="#lb" data-jump><i>💡</i>Street Lights &amp; Boxes</a><a href="#planner" data-jump><i>🧮</i>Plan Your System</a><a href="#about" data-jump><i>ℹ️</i>About Us</a><a href="#contact" data-jump><i>📞</i>Contact</a></div></nav></header>
+<main class="wrap">
+<div class="hero"><div><h1>Solar helps you cook!</h1><p>Cworth Energy, your best choice for solar panels, inverters and lithium batteries.</p><a class="btn" href="#panels" data-jump>Shop now</a></div><div class="ht"><img src="assets/products/p4.webp" alt=""><img src="assets/products/p14.webp" alt=""></div></div>
+<p id="rm" hidden></p>
+<section class="cat" id="panels"><div class="ch"><h2>☀️ Solar Panels</h2><button class="all" type="button">See all ›</button></div><div class="row" data-c="pan"></div></section>
+<section class="cat" id="ci"><div class="ch"><h2>🔌 Inverters &amp; Controllers</h2><button class="all" type="button">See all ›</button></div><div class="row" data-c="ci"></div></section>
+<section class="cat" id="bat"><div class="ch"><h2>🔋 Batteries &amp; Storage</h2><button class="all" type="button">See all ›</button></div><div class="row" data-c="bat"></div></section>
+<section class="cat" id="lb"><div class="ch"><h2>💡 Street Lights &amp; Boxes</h2><button class="all" type="button">See all ›</button></div><div class="row" data-c="lb"></div></section>
+<section class="box more" id="planner"><h2>Plan your system</h2><p>Tell us what you want to power and we will suggest an inverter, battery and panels from the catalog.</p><div class="pl"><div><div class="ap" id="ap"></div></div><div class="res" id="res" aria-live="polite"></div></div></section>
+<section class="box more" id="about"><h2>About Cworth Energy</h2><p>A professional manufacturer of one-stop off-grid solar system solutions, with more than 10 years of experience. Product is the root, enterprise is the tree, brand is the shadow.</p><div class="cols"><div><h3>Vision</h3><p>To be a global company that continues to create value.</p></div><div><h3>Mission</h3><p>Continuous innovation to meet users’ new energy power needs.</p></div><div><h3>Values</h3><p>Refuse speculation, solve problems, and work as a team to high standards.</p></div></div></section>
+<section class="box more" id="contact"><h2>Contact us</h2><p>Reach us any way you like.</p><div class="ct">
+<div><h3>WhatsApp</h3><p>+256 795 071 771</p><a class="btn wa" data-wa="gen" target="_blank" rel="noopener" href="https://wa.me/256795071771?text=Hello%20Cworth%20Energy%2C%20I%20would%20like%20to%20ask%20about%20your%20products.">Chat on WhatsApp</a></div>
+<div><h3>Email</h3><p>kyeyuneemmanuel1@gmail.com</p><a class="btn mail" data-mail="gen" href="mailto:kyeyuneemmanuel1@gmail.com?subject=Product%20inquiry&amp;body=Hello%20Cworth%20Energy%2C%0A%0AI%20would%20like%20to%20ask%20about%20your%20products.%0A%0AFor%20a%20quick%20reply%2C%20message%20me%20on%20WhatsApp%3A%20https%3A%2F%2Fwa.me%2F256795071771%0A%0AThank%20you.">Send email</a><a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/256795071771">Or WhatsApp directly</a></div>
+<div><h3>Phone</h3><p>0795071771 / +256 795 071 771</p><a class="btn call" data-call href="tel:+256795071771">📞 Open dial pad</a></div></div>
+<form class="q" id="qf"><h3 style="margin:14px 0 0">Ask about a product</h3><select id="qp" aria-label="Product"></select><textarea id="qm" rows="2" aria-label="Extra details" placeholder="Quantity, location, system size (optional)"></textarea><div class="two"><button class="btn wa" type="submit">Send via WhatsApp</button><button class="btn mail" type="button" id="qe">Send via email</button></div></form></section>
+</main>
+<footer>Cworth Energy · Off-grid solar and energy storage</footer>
+<div class="dock"><a class="btn wa" data-wa="gen" target="_blank" rel="noopener" href="https://wa.me/256795071771?text=Hello%20Cworth%20Energy%2C%20I%20would%20like%20to%20ask%20about%20your%20products.">WhatsApp</a><a class="btn call" data-call href="tel:+256795071771">📞 Call</a><a class="btn mail" data-mail="gen" href="mailto:kyeyuneemmanuel1@gmail.com?subject=Product%20inquiry">Email</a></div>
+<dialog id="dlg" aria-labelledby="dt"><div class="dh"><b id="dt"></b><button id="dx" aria-label="Close">✕</button></div><div class="db" id="dbody"></div></dialog>
 <script>
-const SITE_CONFIG={whatsapp:"256795071771",tel:"+256795071771",telDisplay:"0795071771 / +256 795 071 771",email:"kyeyuneemmanuel1@gmail.com",company:"Cworth Energy",showPrices:false,branches:[["Kireka","+256705068386"],["Mbarara","+256784877886"]]};
-const PAGES={};[4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23].forEach(function(n){PAGES[n]="assets/catalog/p"+n+".jpg"});
-const CATS={sol:"Solar Panels",mppt:"MPPT Controllers",inv:"Inverters",bat:"LiFePO4 & Gel Batteries",st:"Street Lights",aio:"All-in-One & E-Box"};
-const L="Cycle life",W="Net weight",D="Dimensions";
-const LI="≥6000 cycles @ 80% DOD, 25°C, 0.5C";
-// Media manifest: p = catalog PDF page (spec sheet with product photo, drawings, diagrams); pos = 0 left / 100 right half of the spread.
-const P=[
-{c:"sol",n:"Mono Half-Cut Solar Panel",m:["CE-200W","CE-320W","CE-350W"],p:4,h:["Mono TOPCon 182mm, 80 cells (8×10)","Module efficiency ≥23%","IP68 junction box, 12/30-year warranty"],s:[["Max power (Pmax)","200W","320W","350W"],["Vmp","22.8V","34V","34V"],["Imp","8.88A","9.4A","10.2A"],["Voc","27.1V","40.8V","40.8V"],["Isc","9.02A","10A","10.8A"],["Efficiency STC","≥23%"],["Max system voltage","1000V","1500V","1500V"],[D,"1480×680×20mm","1640×992×30mm","1640×992×30mm"],[W,"9.2kg","16.2kg","16.2kg"],["Operating temp","−40°C to +85°C"],["Load","2400Pa wind / 5400Pa snow"],["Warranty","12-year product / 30-year linear power"]]},
-{c:"sol",n:"Mono Half-Cut Solar Panel",m:["CE-400W","CE-420W"],p:5,h:["Mono TOPCon 182mm, 100 cells (10×10)","1956×992×30mm, 19–20kg","1000/1500VDC (IEC)"],s:[["Max power (Pmax)","400W","420W"],["Vmp","31.4V","31.4V"],["Imp","12.7A","13.38A"],["Voc","34.8V","34.8V"],["Isc","13.5A","14.18A"],["Efficiency STC","≥23%"],["Max system voltage","1000/1500VDC (IEC)"],["Series fuse rating","30A"],[D,"1956×992×30mm"],[W,"19–20kg"],["Operating temp","−40°C to +85°C"],["Warranty","12-year product / 30-year linear power"]]},
-{c:"sol",n:"Mono Half-Cut Solar Panel",m:["CE-500W","CE-550W","CE-600W"],p:6,h:["Mono TOPCon 182mm, 144 cells (12×12)","Up to 600W per module","2400Pa wind / 5400Pa snow load"],s:[["Max power (Pmax)","500W","550W","600W"],["Vmp","40.65V","41.95V","41.95V"],["Imp","12.3A","13.12A","14.3A"],["Voc","48.2V","50.34V","50.34V"],["Isc","13.01A","13.91A","15.16A"],["Efficiency STC","≥23%"],["Max system voltage","1000/1500VDC (IEC)"],["NOCT","45±2°C"],[D,"1908×1134×30mm","2279×1134×30mm","2279×1134×30mm"],[W,"22.5kg","27.5kg","27.5kg"],["Warranty","12-year product / 30-year linear power"]]},
-{c:"sol",n:"Bifacial Half-Cut Solar Panel",m:["CE-BF650W"],p:7,h:["n-type Bycium+ 16BB, up to 26% cell efficiency","144 cells (6×24), 2279×1134×30mm","Lower LID, better low-light response"],s:[["Max power (Pmax)","650W"],["Vmp / Imp","42.9V / 15.15A"],["Voc / Isc","51.5V / 16.06A"],["Efficiency STC","≥23%"],["Cells","144 (6×24), MONO TOPCon 182×182mm"],["Max system voltage","1000/1500VDC (IEC)"],[D,"2279×1134×30mm"],[W,"25–26kg"],["Warranty","12-year product / 30-year linear power"]]},
-{c:"mppt",n:"MPPT Solar Charge Controller",m:["CE-M4048","CE-M8048","CE-M12048"],p:8,h:["40A / 80A / 120A, auto 12/24/48V","Max efficiency >98%","Supports User-defined, AGM, FLD, LI batteries"],s:[["Max battery current","40A","80A","120A"],["System voltage","12/24/48V DC (auto-detect)"],["Max PV input voltage","145V","200V","200V"],["PV start-up voltage","25V"],["Max PV power @12V","570W","1130W","1700W"],["Max PV power @24V","1130W","2260W","3400W"],["Max PV power @48V","2270W","4520W","6800W"],["Charging","3-step: Bulk, Absorption, Float"],["Operating temp","−25°C to 60°C"],[W,"1.6kg","4.2kg","6.8kg"],[D,"205×133×76mm","280×178×122mm","340×215×125mm"]]},
-{c:"inv",n:"Inverter ECO Series (High Frequency)",m:["CE-H1.8K-ECO","CE-H3.6K-ECO","CE-H6K-ECO"],p:9,h:["Pure sine wave, built-in MPPT","Peak efficiency >95%, runs without battery","BMS/RS485 and WiFi card support"],s:[["Rated capacity","1800VA / 1600W","3600W","6000W"],["Battery voltage","12Vdc","24Vdc","48Vdc"],["Max PV input power","2000W","6000W","6200W"],["MPPT range","60–500Vdc","120–500Vdc","120–500Vdc"],["Max PV charge current","100A","120A","100A"],["Max AC charge current","60A","80A","80A"],["Output","220/230/240VAC ±5%, pure sine wave"],["Parallel","Up to 12 units (6KVA model, battery required)"],[D,"390×286×97.5mm","403×310×106.5mm","488×350×120mm"]]},
-{c:"inv",n:"Inverter Series (High Frequency)",m:["CE-H1.8K","CE-H4K","CE-H6K","CE-H12K"],p:10,h:["1.8 / 4 / 6 / 12 KVA pure sine wave","Pass-through without battery","Parallel up to 12 units (6K / 12K)"],s:[["Rated output","1500W","4000W","6000W","12000W"],["DC input","12V","24V","48V","48V"],["Max grid charge","60A","100A","120A","210A"],["Max PV input power","650W","6000W","8000W","16000W"],["Max PV open-circuit","130V","500V","500V","500V"],["Max solar charging","45A","120A","120A","210A"],["Peak efficiency","93%"],["Output","230Vac ±5%, pure sine wave"],[W,"5.5kg","9.2kg","13kg","27kg"],[D,"350×290×108mm","347×445×120mm","347×445×120mm","525×630×125mm"]]},
-{c:"inv",n:"Inverter TS Series (High Frequency)",m:["CE-H12K-TS5"],p:11,h:["12KVA / 12000W, 48V","Max PV input 16000W, 210A charging","Parallel up to 12 units"],s:[["Rated output","12000VA / 12000W"],["DC input","48V"],["Max PV input power","16000W"],["PV voltage range","120–450V (500V max Voc)"],["Max charging current","210A"],["Max PV input current","27A+27A"],["Peak efficiency","≥93%"],["Parallel","Up to 12 units"],[D,"645×535×140mm"]]},
-{c:"inv",n:"Transformer Based Inverter",m:["CE-L10K"],p:12,h:["10KVA / 8000W, 48V DC","90–280V wide AC input","2× surge rating for 5 seconds"],s:[["Rated output","10000VA / 8000W"],["DC input","48V"],["AC input range","90–280Vac"],["Max charge current","80A"],["Peak efficiency","90%"],["Surge rating","2× rated power for 5s"],[W,"55kg"],[D,"582×446×204mm"]]},
-{c:"bat",n:"LiFePO4 Battery – UBA Series",m:["CE-UBA-5116"],p:13,h:["16kWh, 51.2V, on casters","5120W normal / 10240W max output","Parallel 1–6 units"],s:[["Capacity","16kWh"],["Voltage","51.2V (48–57.6V)"],["Max charge / discharge","200A"],["Output power","5120W normal / 10240W max"],["Parallel","1–6"],[L,LI],[W,"120kg"],[D,"875×441×313mm"]]},
-{c:"bat",n:"LiFePO4 Battery – LBD / LBT Series",m:["CE-LBD-24200C","CE-LBT-24100C","CE-LBT-48100C"],p:14,h:["Stackable modular design","2kWh to 5kWh, 25.6V / 51.2V","Parallel 1–6 units"],s:[["Capacity","5kWh","2kWh","5kWh"],["Voltage","25.6V","25.6V","51.2V"],["Max charge / discharge","150A","100A","100A"],["Normal output","2560W","1536W","3072W"],["Max output","3840W","2560W","5120W"],[L,LI],[W,"43kg","31.2kg","45kg"],[D,"520×360×370mm","480×320×195mm","490×440×185mm"]]},
-{c:"bat",n:"LiFePO4 Battery – LBF / LBC Series",m:["CE-LBC-48200C","CE-LBF-48300C","CE-LBC-48400"],p:15,h:["10kWh, 15kWh and 20kWh, 51.2V","5120W normal / 10240W max output","Parallel 1–6 units"],s:[["Capacity","10kWh","15kWh","20kWh"],["Voltage","51.2V (48–57.6V)"],["Output power","5120W normal / 10240W max"],["Max charge / discharge","—","200A","200A"],[L,LI],["Weight","85kg (gross)","129.5kg","135kg"],[D,"850×450×200mm (package)","650×350×725mm","700×380×725mm"]]},
-{c:"bat",n:"LiFePO4 Battery – LBW Series",m:["CE-LBW-24300C","CE-LBW-48100C","CE-LBW-48200C"],p:16,h:["Wall or floor mounting, top wiring exit","RS485 / CAN communication","7.6kWh to 10kWh"],s:[["Capacity","7.6kWh","5kWh","10kWh"],["Voltage","25.6V","51.2V","51.2V"],["Max charge / discharge","150A","100A","200A"],["Normal output","2560W","3072W","5120W"],["Max output","3840W","5120W","10240W"],["Comm. port","—","RS485, CAN","RS485, CAN"],[L,LI],[W,"58kg","63kg","72kg"],[D,"450×400×272mm","600×490×230mm","730×490×230mm"]]},
-{c:"bat",n:"LiFePO4 Battery – OBD Series",m:["CE-OBD-2503","CE-OBD-2506"],p:17,h:["25.6V, 3kWh and 6kWh","Wall or floor mounting","Parallel 1–6 units"],s:[["Capacity","3kWh","6kWh"],["Voltage","25.6V (24–28.8V)"],["Max charge / discharge","150A"],["Normal output","1280W","2560W"],["Max output","2560W","5120W"],[L,LI],[W,"45kg","70kg"],[D,"680×490×235mm"]]},
-{c:"bat",n:"LiFePO4 Battery – GCL Series",m:["CE-GCL-12100C","CE-GCL-12200","CE-GCL-12300"],p:18,h:["12.8V monoblocks, 1.28 / 2.56 / 3.84kWh","Up to 2 in series, up to 4 in parallel","Compact 12V lithium for small systems"],s:[["Capacity","1.28kWh","2.56kWh","3.84kWh"],["Voltage","12.8V (12–14.4V)"],["Max charge / discharge","100A"],["Normal output","640W","1280W","1280W"],["Max output","1280W","1920W","1920W"],["Series / parallel","Up to 2 / up to 4"],["Cycle life","≥3200 @ 25°C"],["Net weight","17kg","17.6kg","29kg"],[D,"350×235×260mm","380×240×277mm","380×240×277mm"]]},
-{c:"bat",n:"GCL Battery Equalizer",m:["CE-PE2405"],p:18,h:["For 2×12V battery banks","Optimizing current 0–5A","Reverse polarity protection"],s:[["Battery nominal voltage","2×12V"],["Optimizing current","0–5A"],["Quiescent current","<3mA"],["Low voltage disconnect","10V"],["Working temp","−10°C to 45°C"],[D,"83×63×28mm"]]},
-{c:"bat",n:"Gel Battery – Deep Cycle",m:["G-12V 100AH","G-12V 200AH"],p:19,h:["12V silica gel lead-acid","Self-discharge <3% per month at 25°C","Deep-cycle, vertical or horizontal use"],s:[["Capacity","100Ah @10h","200Ah @10h"],["Voltage","12V (6 cells)"],["Max discharge (5s)","1000A","2000A"],["Internal resistance","~5.0mΩ","~4.0mΩ"],["Max charging current","30A","60A"],["Float voltage","13.6–13.8V DC at 25°C"],[W,"27.8kg","56.0kg"],["Size","330×171×218mm","522×220×240mm"]]},
-{c:"st",n:"All-in-One Solar Street Light",m:["CE-TK-60W","C2-C60W","C2-C100W","C1-100W"],p:20,h:["Integrated LiFePO4 + mono solar panel","Philips LED chips, IP65 waterproof","3–5+ rainy days autonomy"],s:[["Solar panel (mono)","60W","65W","105W","145W"],["Battery (built-in)","256Wh","340Wh","560Wh","920Wh"],["Luminous flux","7584lm","14400lm","21600lm","30200lm"],["Install height","3–6m","4–5m","4–7m","6–9m"],["Rainy-day support",">5 days",">5 days",">5 days","3–5 days"],["Working time","≥12 hours per day"],["Waterproof","IP65"],[D,"310×310×110mm","1159×394×65mm","1489×394×65mm","1600×489×69mm"]]},
-{c:"aio",n:"All-in-One Energy Storage System",m:["AESS-10K16P"],p:21,pos:0,h:["10KVA / 10000W, 16kWh storage","Dual MPPT, up to 16000W PV","2 AC outputs + smart load, parallel up to 12"],s:[["Capacity","16kWh"],["Rated output","10000W"],["Max charge / discharge","170A / 200A"],["PV voltage range","120–450V (500V max)"],["Max PV input power","16000W"],["Parallel","Up to 12 units"],[L,LI],[W,"163kg"],[D,"750×450×880mm"]]},
-{c:"aio",n:"Household Electric Box",m:["E-BOX","E-BOX Pro"],p:21,pos:100,h:["AC and DC protection and control","Surge rating In = 20kA (8/20µs)","Overload, short-circuit, lightning protection"],s:[["Max AC input current","63A","100A"],["AC operation voltage","80–300V","90–280V"],["Protection level","IP30"],["Surge rating","In = 20kA (8/20µs)"],["DC input","<500V / 63A","<500V / 63A ×2"],[W,"2.82kg","6.65kg"],[D,"360×210×90mm","370×315×98mm"]]},
-{c:"aio",n:"50kW Hybrid Inverter (3-phase)",m:["S6-EH3P50K-H"],p:22,pos:0,h:["Max PV input 1000V, 4 MPPT inputs","Battery range 150–800V","IP66, 73kg"],s:[["Max PV input voltage","1000V"],["MPPT voltage range","150–850V"],["Max PV input current","40A ×4"],["Battery voltage range","150–800V"],["AC input / generator","50kW"],["Ingress protection","IP66"],[W,"73kg"],["Dimensions (W/H/D)","530×880×290mm"]]},
-{c:"aio",n:"High Voltage Battery System 150kWh",m:["CE-HVA-300512"],p:22,pos:100,h:["150kWh LFP, rack-mounting design","448–584V, 75kW max charge/discharge","CAN communication"],s:[["Capacity","150kWh LFP (LiFePO4)"],["Modules","10 (16S, 10S1P)"],["Working voltage","448–584V"],["Max charge / discharge","150A"],["Max power","75kW"],[L,LI],["Protection grade","IP21"],[D,"880×810×1750mm"]]}
+var SITE_CONFIG={whatsapp:"256795071771",tel:"+256795071771",telDisplay:"0795071771 / +256 795 071 771",email:"kyeyuneemmanuel1@gmail.com",company:"Cworth Energy"};
+var C=SITE_CONFIG;
+// Media manifest: product i uses assets/products/p{i+1}.webp (its own image from the catalog). Spec strings: "Label|Value;..."
+var P=[
+{n:"CE-200W Mono Solar Panel",c:"pan",s:"Maximum power|200W;Module size|1480×680×25mm;Max power voltage (Vmp)|22.8V;Max power current (Imp)|8.88A;Open-circuit voltage (Voc)|27.1V;Short-circuit current (Isc)|9.02A;Weight|9.2kg;Warranty|12 years"},
+{n:"CE-600W Mono Solar Panel",c:"pan",s:"Maximum power|600W;Module size|2279×1134×35mm;Max power voltage (Vmp)|41.95V;Max power current (Imp)|14.3A;Open-circuit voltage (Voc)|50.34V;Short-circuit current (Isc)|15.16A;Weight|27.5kg;Warranty|12 years"},
+{n:"CE-BF650W 650W Bifacial Solar Panel",c:"pan",s:"Maximum power|650W;Type|Bifacial half-cut module;Module size|2279×1134×35mm;Max power voltage (Vmp)|42.9V;Max power current (Imp)|15.15A;Open-circuit voltage (Voc)|51.5V;Short-circuit current (Isc)|16.06A;Weight|25–26kg;Warranty|12 years"},
+{n:"CE-H6K-ECO 6kVA Hybrid MPPT Inverter",c:"ci",s:"Rated output|6000W;DC input voltage|48V;Output frequency|50/60Hz;MPPT voltage range|120–450V;Net weight|13kg;Warranty|3 years"},
+{n:"CE-H4K 4kVA Hybrid Inverter",c:"ci",s:"Rated output|4000W;DC input voltage|24V;MPPT voltage range|85–450V;Max charge / discharge (battery)|120A / 160A;Gross weight|11.4kg;Package size|240×365×463mm;Warranty|3 years"},
+{n:"CE-H1.8K 1.8kVA Hybrid MPPT Inverter",c:"ci",s:"Rated output|1500W;DC input voltage|12V;MPPT voltage range|15–130V;Max charge / discharge (battery)|105A / 150A;Gross weight|6.5kg;Package size|495×385×165mm;Warranty|2 years"},
+{n:"CE-10K 10kVA Transformer Based Inverter",c:"ci",s:"Rated output|10000VA / 8000W;DC input voltage|48V;Input voltage|220Vac;Max charge current|80A;Net weight|55kg;Product size|582×446×204mm;Warranty|3 years"},
+{n:"CE-H12K-TS5 12kVA Hybrid Inverter",c:"ci",s:"Rated output|12000W;DC input voltage|48V;Output frequency|50/60Hz;MPPT voltage range|120–450V;Max charge / discharge (battery)|210A / 230A;Gross weight|27kg;Package size|525×630×125mm;Warranty|3 years"},
+{n:"CE-M4048 40A MPPT Charge Controller",c:"ci",s:"Max battery current|40A;System voltage|12V / 24V / 48V (auto detection);PV start-up voltage|25V;Max solar input voltage|145V;Net weight|1.6kg;Product size|205×133×76mm;Warranty|2 years"},
+{n:"CE-M12048 120A MPPT Charge Controller",c:"ci",s:"Max battery current|120A;System voltage|12V / 24V / 48V (auto detection);PV start-up voltage|25V;Max solar input voltage|200V;Net weight|6.8kg;Product size|340×215×125mm;Warranty|2 years"},
+{n:"CE-LBD-24200C 5kWh Lithium Battery",c:"bat",s:"Capacity|5kWh;Normal voltage|25.6V (24–28.8V);Normal output power|2560W;Max output power|3840W;Gross weight|63.8kg;Package size|596×406×400mm;Warranty|8 years"},
+{n:"CE-LBW-48100C 5kWh Lithium Battery",c:"bat",s:"Capacity|5kWh;Normal voltage|51.2V (48–57.6V);Normal output power|3072W;Max output power|5120W;Gross weight|63kg;Package size|600×490×230mm;Warranty|5 years"},
+{n:"CE-LBC-48200C 10kWh Lithium Battery",c:"bat",s:"Capacity|10kWh;Normal voltage|51.2V (48–57.6V);Normal output power|5120W;Max output power|10240W;Gross weight|85kg;Package size|850×450×200mm;Warranty|8 years"},
+{n:"CE-LBF-48300C 15kWh Lithium Battery",c:"bat",s:"Capacity|15kWh;Normal voltage|51.2V (48–57.6V);Normal output power|5120W;Max output power|10240W;Gross weight|145.2kg;Package size|690×360×960mm;Warranty|8 years"},
+{n:"CE-LBC-48400C 20kWh Lithium Battery",c:"bat",s:"Capacity|20kWh;Normal voltage|51.2V (48–57.6V);Normal output power|5120W;Max output power|10240W;Gross weight|150kg;Package size|1020×570×400mm;Warranty|8 years"},
+{n:"CE-GCL-12100 1.28kWh Lithium Battery",c:"bat",s:"Capacity|1.28kWh;Normal voltage|12.8V (12–14.4V);Normal output power|640W;Max output power|1280W;Net weight|17kg;Package size|350×235×260mm;Warranty|3 years"},
+{n:"CE-GCL-12200 2.56kWh Lithium Battery",c:"bat",s:"Capacity|2.56kWh;Normal voltage|12.8V (12–14.4V);Normal output power|1280W;Max output power|1920W;Net weight|17.6kg;Package size|380×240×277mm;Warranty|3 years"},
+{n:"CE-GCL-12300 3.84kWh Lithium Battery",c:"bat",s:"Capacity|3.84kWh;Normal voltage|12.8V (12–14.4V);Normal output power|1280W;Max output power|1920W;Net weight|29kg;Package size|380×240×277mm;Warranty|3 years"},
+{n:"G-12V 200AH Gel Battery",c:"bat",s:"Capacity|200Ah @ 10-hour rate (1.80V per cell, 25°C);Voltage per unit|12V (6 cells);Weight|56kg;Size|522×219×240mm;Warranty|1.5 years"},
+{n:"G-12V 100AH Gel Battery",c:"bat",s:"Capacity|100Ah @ 10-hour rate (1.80V per cell, 25°C);Voltage per unit|12V (6 cells);Weight|27.8kg;Size|330×171×218mm;Warranty|1.5 years"},
+{n:"TK-60W Solar Flood Light",c:"lb",s:"Solar panel (mono)|60W;Built-in lithium battery|256Wh;Luminous flux|7584lm;Package size|310×310×110mm;Warranty|5 years"},
+{n:"C2-C100W All-in-One Solar Street Light",c:"lb",s:"Solar panel (mono)|105W;Built-in lithium battery|560Wh;Luminous flux|21600lm;Package size|1507×405×158mm (2 pcs);Warranty|5 years"},
+{n:"E-BOX Household Electric Box",c:"lb",s:"Rated AC voltage|220V;Operating voltage range|80–300V;Rated current|63A;Gross weight|3.13kg;Size|360×210×100mm;Warranty|3 years"},
+{n:"Portable Power Generator 48V 16kWh",c:"lb",s:"Battery|48V 16kWh;Output|230VAC, 50Hz;Max PV input (MPPT)|120–450V, 27A + 27A;Net weight|163kg;Size|750×450×880mm;Warranty|8 years"}
 ];
-const PRICE={};
-const WAR={"CE-200W":"12 yrs","CE-600W":"12 yrs","CE-BF650W":"12 yrs","CE-H6K-ECO":"3 yrs","CE-H4K":"3 yrs","CE-H1.8K":"2 yrs","CE-L10K":"3 yrs","CE-H12K-TS5":"3 yrs","CE-M4048":"2 yrs","CE-M12048":"2 yrs","CE-LBD-24200C":"8 yrs","CE-LBW-48100C":"5 yrs","CE-LBC-48200C":"8 yrs","CE-LBF-48300C":"8 yrs","CE-LBC-48400":"8 yrs","CE-GCL-12100C":"3 yrs","CE-GCL-12200":"3 yrs","CE-GCL-12300":"3 yrs","G-12V 200AH":"1.5 yrs","G-12V 100AH":"1.5 yrs","CE-TK-60W":"5 yrs","C2-C100W":"5 yrs","E-BOX":"3 yrs","AESS-10K16P":"8 yrs"};
-const money=n=>"UGX "+n.toLocaleString("en-US");
-function rowsOf(x){const r=x.s.slice(),w=x.m.map(m=>WAR[m]||"—");if(w.some(v=>v!=="—"))r.push(["Listed warranty"].concat(w));if(SITE_CONFIG.showPrices)r.unshift(["Price"].concat(x.m.map(m=>PRICE[m]?money(PRICE[m]):"Ask us")));return r}
-function priceHtml(x){if(!SITE_CONFIG.showPrices)return"";const p=x.m.map(m=>PRICE[m]).filter(Boolean);if(!p.length)return'<div class="price rq">Request price</div>';const one=x.m.length===1,all=p.length===x.m.length,pm=x.m.filter(m=>PRICE[m]);return'<div class="price">'+(one?"":all?"<small>From</small> ":"<small>"+pm.filter(m=>PRICE[m]===Math.min.apply(null,p))[0]+"</small> ")+money(Math.min.apply(null,p))+"</div>"}
-const C=SITE_CONFIG,wa=t=>`https://wa.me/${C.whatsapp}?text=${encodeURIComponent(t)}`;
-const msg=(n,m)=>`Hello ${C.company}, I would like more information regarding the ${n} (${m.join(" / ")}).`;
-const mail=(n,m,x)=>`mailto:${C.email}?subject=${encodeURIComponent("Product inquiry: "+n+" ("+m.join(" / ")+")")}&body=${encodeURIComponent(msg(n,m)+(x?"\n\n"+x:"")+`\n\nFor a quick reply, message me on WhatsApp: https://wa.me/${C.whatsapp}\n\nThank you.`)}`;
-const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const gen="Hello Cworth Energy, I would like to ask about your solar and energy storage products.";
-$$("[data-call]").forEach(a=>a.href="tel:"+C.tel);
-$$('[data-wa="gen"]').forEach(a=>a.href=wa(gen));
-$$('[data-mail="gen"]').forEach(a=>a.href=`mailto:${C.email}?subject=${encodeURIComponent("Product inquiry")}&body=${encodeURIComponent("Hello Cworth Energy,\n\nI would like to ask about your products.\n\nFor a quick reply, message me on WhatsApp: https://wa.me/"+C.whatsapp+"\n\nThank you.")}`);
-$("#waTxt").innerHTML=`Chat directly at <b>+256 795 071 771</b>. Message is pre-filled for you.`;
-$("#mailTxt").innerHTML=`${C.email}<br>The email body includes a direct WhatsApp link: <a href="https://wa.me/${C.whatsapp}" target="_blank" rel="noopener">wa.me/${C.whatsapp}</a>`;
-$("#telTxt").textContent=C.telDisplay+" – tap to open your dial pad.";
-const img=(el,p,pos)=>{if(PAGES[p]){el.style.backgroundImage=`url(${PAGES[p]})`;if(pos!==undefined){el.style.backgroundSize="200% auto";el.style.backgroundPosition=pos+"% 0"}}};
-const REG={"West Africa":"Nigeria, Ghana, Guinea, Mali, Liberia, Sierra Leone, Niger, Burkina Faso","East Africa":"Uganda, Tanzania","Central Africa":"Cameroon, Chad, Central African Republic, Republic of the Congo, DRC Congo","Middle East":"Lebanon"};
-$("#reg").innerHTML=Object.entries(REG).map(([k,v])=>`<div class="box"><h4>${k}</h4><span>${v}</span></div>`).join("");
-$("#pills").innerHTML="Nigeria,Cameroon,Chad,Ghana,Lebanon,Guinea,Uganda,Mali,Congo,Tanzania,Liberia,Sierra Leone,Niger".split(",").map(x=>`<span>${x}</span>`).join("");
-let cur="all";
-$("#filters").innerHTML=[["all","All"],...Object.entries(CATS)].map(([k,v])=>`<button class="chip" data-k="${k}" aria-pressed="${k==="all"}">${v}</button>`).join("");
-$$(".grid").forEach(g=>{const cs=g.dataset.cats.split(",");g.innerHTML=P.map((x,i)=>cs.includes(x.c)?`<article class="card" data-c="${x.c}" data-n="${i}"><div class="img" data-i="${i}"><img src="assets/products/p${i}.webp" alt="${x.n} ${x.m.join(", ")}" loading="lazy" onerror="this.style.display='none'"></div><div class="cb"><h3>${x.n}</h3><div class="codes">${x.m.join(" · ")}</div>${priceHtml(x)}<ul>${x.h.slice(0,2).map(t=>`<li>${t}</li>`).join("")}</ul><div class="acts2"><a class="btn wa" target="_blank" rel="noopener" href="${wa(msg(x.n,x.m))}">Order on WhatsApp</a><button class="btn" data-i="${i}">View specs</button><button class="btn add" data-a="${i}" aria-pressed="false">＋ Add to list</button></div></div></article>`:"").join("")});
-let sq="";const IDX=P.map(x=>(x.n+" "+x.m.join(" ")+" "+x.h.join(" ")+" "+CATS[x.c]+" "+x.s.map(r=>r.join(" ")).join(" ")).toLowerCase());
-function filt(k){if(k)cur=k;$$(".chip").forEach(c=>c.setAttribute("aria-pressed",c.dataset.k===cur));const t=sq.toLowerCase().split(/\s+/).filter(Boolean);let n=0;$$(".card").forEach(c=>{const ok=(cur==="all"||c.dataset.c===cur)&&t.every(w=>IDX[c.dataset.n].indexOf(w)>-1);c.hidden=!ok;if(ok)n++});$$(".grid").forEach(g=>{g.closest("section").hidden=![...g.children].some(c=>!c.hidden)});$("#nores").hidden=n>0}
-$("#sq").oninput=e=>{sq=e.target.value;filt()};$("#nwa").href=wa("Hello Cworth Energy, I could not find a product when searching for: "+sq);
-$("#filters").onclick=e=>{const b=e.target.closest(".chip");if(b)filt(b.dataset.k)};
-const dlg=$("#dlg");
-function showSpec(i){const x=P[i],n=x.m.length;
-$("#dt").textContent=x.n+" – "+x.m.join(" / ");
-const rows=rowsOf(x).map(r=>`<tr><td>${r[0]}</td>${r.length===2?`<td colspan="${n}">${r[1]}</td>`:r.slice(1).map(v=>`<td>${v}</td>`).join("")}</tr>`).join("");
-$("#dbody").innerHTML=`<div class="tw"><table><thead><tr><th>Model</th>${x.m.map(m=>`<th>${m}</th>`).join("")}</tr></thead><tbody>${rows}</tbody></table></div>
-<div class="mrow">${x.m.map(m=>`<a class="btn wa" target="_blank" rel="noopener" href="${wa(msg(x.n,[m]))}">WhatsApp: ${m}</a>`).join("")}</div>
-<div class="mrow"><a class="btn wa" target="_blank" rel="noopener" href="${wa(msg(x.n,x.m))}">WhatsApp (all models)</a><a class="btn mail" href="${mail(x.n,x.m)}">Email inquiry</a><a class="btn call" href="tel:${C.tel}">📞 Call</a></div>
-${PAGES[x.p]?`<div class="fig"><img src="${PAGES[x.p]}" alt="Catalog spec sheet for ${x.n}: photos, engineering drawings and wiring diagrams"><small>Figure: Cworth Product Catalog 2026, page ${String(x.p+1).padStart(2,"0")} – photos, drawings and connection diagrams for ${x.m.join(", ")}.</small></div>`:""}`;
-if(dlg.showModal){dlg.showModal()}else{dlg.setAttribute("open","")}}
-document.addEventListener("click",e=>{const b=e.target.closest("[data-i]");if(b)showSpec(b.dataset.i)});
-$("#dx").onclick=()=>dlg.close();dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close()});
-$("#qp").innerHTML=P.map((x,i)=>`<option value="${i}">${x.n} (${x.m.join(" / ")})</option>`).join("");
-const q=()=>{const x=P[$("#qp").value];return[x,$("#qm").value.trim()]};
-$("#qf").onsubmit=e=>{e.preventDefault();const[x,t]=q();open2(wa(msg(x.n,x.m)+(t?" "+t:"")))};
-$("#qe").onclick=()=>{const[x,t]=q();location.href=mail(x.n,x.m,t)};
-function open2(u){window.open(u,"_blank","noopener")}
-
-const mailRaw=(s,b)=>`mailto:${C.email}?subject=${encodeURIComponent(s)}&body=${encodeURIComponent(b+`\n\nFor a quick reply, message me on WhatsApp: https://wa.me/${C.whatsapp}\n\nThank you.`)}`;
-const SEL=[];
-const listMsg=()=>"Hello Cworth Energy, I would like information on these products:\n"+SEL.map((i,k)=>(k+1)+". "+P[i].n+" ("+P[i].m.join(" / ")+")").join("\n");
-function tray(){$("#hc").textContent=SEL.length;$("#tray").hidden=!SEL.length;$$(".add").forEach(b=>{const on=SEL.indexOf(+b.dataset.a)>-1;b.setAttribute("aria-pressed",on);b.textContent=on?"✓ In list":"＋ Add to list"});
-$("#tl").innerHTML=SEL.map(i=>`<span class="tp">${P[i].m[0]}${P[i].m.length>1?" +":""}<button data-r="${i}" aria-label="Remove ${P[i].n}">×</button></span>`).join("");$("#tcount").textContent=SEL.length;
-$("#tc").disabled=SEL.length<2||SEL.length>4;$("#tc").textContent=SEL.length>4?"Compare (max 4)":"Compare";
-if(SEL.length){$("#tw").href=wa(listMsg());$("#tm").href=mailRaw("Product inquiry (multiple items)",listMsg())}}
-document.addEventListener("click",e=>{const a=e.target.closest("[data-a]"),r=e.target.closest("[data-r]");
-if(a){const i=+a.dataset.a,k=SEL.indexOf(i);k>-1?SEL.splice(k,1):SEL.push(i);tray()}
-if(r){SEL.splice(SEL.indexOf(+r.dataset.r),1);tray()}});
-$("#tx").onclick=()=>{SEL.length=0;tray()};
-function show(t,html){$("#dt").textContent=t;$("#dbody").innerHTML=html;if(dlg.showModal){if(!dlg.open)dlg.showModal()}else dlg.setAttribute("open","")}
-$("#tc").onclick=()=>{const S=SEL.slice(0,4).map(i=>P[i]),lab=[];S.forEach(x=>rowsOf(x).forEach(r=>{if(lab.indexOf(r[0])<0)lab.push(r[0])}));
-const cnt=l=>S.filter(x=>rowsOf(x).some(r=>r[0]===l)).length;lab.sort((a,b)=>cnt(b)-cnt(a));
-const cell=(x,l)=>{const r=rowsOf(x).find(r=>r[0]===l);return r?(r.length===2?r[1]:r.slice(1).join(" / ")):"—"};
-show("Compare products",`<div class="tw"><table><thead><tr><th>Spec</th>${S.map(x=>`<th>${x.n}</th>`).join("")}</tr></thead><tbody><tr><td>Models</td>${S.map(x=>`<td>${x.m.join(" / ")}</td>`).join("")}</tr>${lab.map(l=>`<tr><td>${l}</td>${S.map(x=>`<td>${cell(x,l)}</td>`).join("")}</tr>`).join("")}</tbody></table></div><div class="mrow"><a class="btn wa" target="_blank" rel="noopener" href="${wa(listMsg())}">WhatsApp these products</a><a class="btn mail" href="${mailRaw("Product inquiry (multiple items)",listMsg())}">Email inquiry</a></div>`)};
-// project gallery
-const G=[["Off-grid and high-voltage battery system, 150kWh – Nigeria"],["24kW energy storage: inverters and gel batteries – Nigeria"],["60kWh energy storage: inverters and lithium batteries – Cameroon"],["Rooftop solar panel installation"],["Wall-mounted inverters with LiFePO4 batteries"],["Off-grid battery and inverter cabinet"]];
-$("#gal").innerHTML=G.map((g,i)=>`<figure data-g="${i+1}"><img src="assets/projects/g${i+1}.webp" alt="${g[0]}" loading="lazy"><figcaption>${g[0]}</figcaption></figure>`).join("");
-$("#gal").onclick=e=>{const f=e.target.closest("figure");if(f)show(G[f.dataset.g-1][0],`<img style="width:100%;border-radius:8px" src="assets/projects/g${f.dataset.g}.webp" alt="">`)};
-// system planner (indicative estimate)
-const AP=[["LED bulbs (10W)",10,5,6],["TV (80W)",80,5,1],["Fan (60W)",60,6,2],["Fridge (150W)",150,8,1],["Freezer (200W)",200,10,0],["Laptop (60W)",60,6,1],["Wi-Fi router (12W)",12,24,1],["Water pump (750W)",750,1,0],["Air conditioner 1HP (900W)",900,6,0],["Microwave (1000W)",1000,.3,0]];
-const INV=[["CE-H1.8K-ECO",1600,12,2000],["CE-H3.6K-ECO",3600,24,6000],["CE-H6K-ECO",6000,48,6200],["CE-H12K",12000,48,16000]];
-const BAT={12:[["CE-GCL-12100C",1.28],["CE-GCL-12200",2.56],["CE-GCL-12300",3.84]],24:[["CE-OBD-2503",3],["CE-LBD-24200C",5],["CE-OBD-2506",6],["CE-LBW-24300C",7.6]],48:[["CE-LBW-48100C",5],["CE-LBW-48200C",10],["CE-LBF-48300C",15],["CE-UBA-5116",16],["CE-LBC-48400",20]]};
-$("#ap").innerHTML=AP.map((a,i)=>`<label for="a${i}">${a[0]}<br><small>${a[2]} h/day</small></label><input id="a${i}" type="number" min="0" max="50" value="${a[3]}">`).join("")+`<label for="sun">Sun hours per day</label><input id="sun" type="number" min="3" max="7" step="0.5" value="5"><label for="days">Backup days (no sun)</label><input id="days" type="number" min="0.5" max="3" step="0.5" value="1">`;
-function plan(){let E=0,Pk=0,L=[];AP.forEach((a,i)=>{const q=+$("#a"+i).value||0;if(q>0){E+=q*a[1]*a[2];Pk+=q*a[1];L.push(q+"× "+a[0].replace(/ \(.*/,""))}});
-const sun=+$("#sun").value||5,days=+$("#days").value||1,R=$("#res");
+var KW={pan:"solar panel module pv",ci:"inverter controller mppt hybrid charger",bat:"battery lithium lifepo4 gel storage",lb:"light lamp street flood box power generator"};
+function $(s){return document.querySelector(s)}function $$(s,r){return[].slice.call((r||document).querySelectorAll(s))}
+function wa(t){return"https://wa.me/"+C.whatsapp+"?text="+encodeURIComponent(t)}
+function mailRaw(s,b){return"mailto:"+C.email+"?subject="+encodeURIComponent(s)+"&body="+encodeURIComponent(b+"\n\nFor a quick reply, message me on WhatsApp: https://wa.me/"+C.whatsapp+"\n\nThank you.")}
+function esc(t){return String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+P.forEach(function(x,i){x.r=x.s.split(";").map(function(r){return r.split("|")});x.idx=(x.n+" "+KW[x.c]+" "+x.s.replace(/[|;]/g," ")).toLowerCase();
+var tip=x.r.slice(0,4).map(function(r){return"<div>"+esc(r[0])+": <b style='display:inline;margin:0'>"+esc(r[1])+"</b></div>"}).join("");
+$('.row[data-c="'+x.c+'"]').insertAdjacentHTML("beforeend",'<article class="card" tabindex="0" role="button" data-i="'+i+'" aria-label="'+esc(x.n)+' – view details"><div class="im"><img src="assets/products/p'+(i+1)+'.webp" alt="'+esc(x.n)+'" loading="lazy"><div class="tip">'+tip+'<b>Click for full details</b></div></div><h3>'+esc(x.n)+'</h3></article>')});
+$$("[data-call]").forEach(function(a){a.href="tel:"+C.tel});
+$("#qp").innerHTML=P.map(function(x,i){return'<option value="'+i+'">'+esc(x.n)+'</option>'}).join("");
+function closeMenu(){$("#menu").hidden=true;$("#mb").setAttribute("aria-expanded","false")}
+$("#mb").onclick=function(){var o=$("#menu").hidden;$("#menu").hidden=!o;this.setAttribute("aria-expanded",o)};
+document.addEventListener("click",function(e){var j=e.target.closest("[data-jump]");if(j){e.preventDefault();closeMenu();if(document.body.classList.contains("searching")){$("#sq").value="";search("")}var t=$(j.getAttribute("href"));setTimeout(function(){t.scrollIntoView({behavior:"smooth",block:"start"})},40);return}
+if(!e.target.closest("#menu")&&!e.target.closest("#mb"))closeMenu();
+var a=e.target.closest(".all");if(a){var s=a.closest(".cat");var o=s.classList.toggle("open");a.textContent=o?"Show less ‹":"See all ›";return}
+var k=e.target.closest("[data-ask]");if(k){e.preventDefault();var d=$("#dlg");d.close?d.close():d.removeAttribute("open");$("#qp").value=k.dataset.ask;$("#contact").scrollIntoView({behavior:"smooth"});return}
+var c=e.target.closest(".card");if(c){show(+c.dataset.i);return}
+if(e.target.id==="dlg")$("#dlg").close()});
+document.addEventListener("keydown",function(e){if(e.key==="Enter"&&e.target.classList&&e.target.classList.contains("card"))show(+e.target.dataset.i)});
+function show(i){var x=P[i];$("#dt").textContent=x.n;$("#dbody").innerHTML='<img src="assets/products/p'+(i+1)+'.webp" alt="'+esc(x.n)+'"><table>'+x.r.map(function(r){return"<tr><td>"+esc(r[0])+"</td><td>"+esc(r[1])+"</td></tr>"}).join("")+'</table><a class="btn call" href="#contact" data-ask="'+i+'">Ask about this product</a>';
+var d=$("#dlg");if(d.showModal){if(!d.open)d.showModal()}else d.setAttribute("open","")}
+$("#dx").onclick=function(){var d=$("#dlg");d.close?d.close():d.removeAttribute("open")};
+var lastQ="";function search(q){if(q===lastQ)return;lastQ=q;var t=q.toLowerCase().split(/\s+/).filter(Boolean),n=0,was=document.body.classList.contains("searching");document.body.classList.toggle("searching",t.length>0);
+$$(".card").forEach(function(c){var ok=t.every(function(w){return P[c.dataset.i].idx.indexOf(w)>-1});c.hidden=!ok;if(ok)n++});
+$$(".cat").forEach(function(s){s.hidden=!$$(".card",s).some(function(c){return!c.hidden})});
+var rm=$("#rm");rm.hidden=!t.length;if(t.length){rm.innerHTML=(n?n+" result"+(n>1?"s":""):"No products found")+" for “"+esc(q.trim())+"” <button type='button' id='cl'>Clear</button>"+(n?"":"<br>Try another word, or call us on 0795071771.");if(!was)window.scrollTo(0,0)}}
+["input","keyup","change","search"].forEach(function(ev){$("#sq").addEventListener(ev,function(){search(this.value)})});
+$("#sf").onsubmit=function(e){e.preventDefault();search($("#sq").value);$("#sq").blur()};
+document.addEventListener("click",function(e){if(e.target.id==="cl"){$("#sq").value="";search("")}});
+function qmsg(){var x=P[$("#qp").value],t=$("#qm").value.trim();return"Hello Cworth Energy, I would like more information regarding the "+x.n+"."+(t?" "+t:"")}
+$("#qf").onsubmit=function(e){e.preventDefault();window.open(wa(qmsg()),"_blank")};
+$("#qe").onclick=function(){location.href=mailRaw("Product inquiry: "+P[$("#qp").value].n,qmsg())};
+var AP=[["LED bulbs (10W)",10,5,6],["TV (80W)",80,5,1],["Fan (60W)",60,6,2],["Fridge (150W)",150,8,1],["Freezer (200W)",200,10,0],["Laptop (60W)",60,6,1],["Wi-Fi router (12W)",12,24,1],["Water pump (750W)",750,1,0],["Air conditioner 1HP (900W)",900,6,0],["Microwave (1000W)",1000,.3,0]];
+var INV=[["CE-H1.8K",1500,12],["CE-H4K",4000,24],["CE-H6K-ECO",6000,48],["CE-H12K-TS5",12000,48]];
+var BAT={12:[["CE-GCL-12100",1.28],["CE-GCL-12200",2.56],["CE-GCL-12300",3.84]],24:[["CE-LBD-24200C",5]],48:[["CE-LBW-48100C",5],["CE-LBC-48200C",10],["CE-LBF-48300C",15],["CE-LBC-48400C",20]]};
+$("#ap").innerHTML=AP.map(function(a,i){return'<label for="a'+i+'">'+a[0]+'<br><small>'+a[2]+' h/day</small></label><input id="a'+i+'" type="number" min="0" max="50" value="'+a[3]+'">'}).join("")+'<label for="sun">Sun hours per day</label><input id="sun" type="number" min="3" max="7" step="0.5" value="5"><label for="days">Backup days (no sun)</label><input id="days" type="number" min="0.5" max="3" step="0.5" value="1">';
+function plan(){var E=0,Pk=0,L=[],R=$("#res");AP.forEach(function(a,i){var q=+$("#a"+i).value||0;if(q>0){E+=q*a[1]*a[2];Pk+=q*a[1];L.push(q+"× "+a[0].replace(/ \(.*/,""))}});
+var sun=+$("#sun").value||5,days=+$("#days").value||1;
 if(!E){R.innerHTML="<h3>Your suggested system</h3><p>Enter the quantity of each appliance to see a suggestion.</p>";return}
-const need=Pk*1.2;let n=1,v=INV.find(x=>x[1]>=need);if(!v){v=INV[3];n=Math.ceil(need/12000)}
-const kwh=E/1000*days/.72,lim=v[2]===12?4:6;let best=null;BAT[v[2]].forEach(b=>{const c=Math.ceil(kwh/b[1]);if(c<=lim){const w=c*b[1]-kwh;if(!best||w<best.w-.01||(Math.abs(w-best.w)<.01&&c<best.c))best={b:b,c:c,w:w}}});
-let big=false;if(!best){const b=BAT[v[2]][BAT[v[2]].length-1];best={b:b,c:Math.ceil(kwh/b[1])};big=true}
-const pn=Math.ceil(E/(sun*.75)/550),pvw=pn*550,over=pvw>v[3]*n;
-const sum=`${n}× ${v[0]}, ${best.c}× ${best.b[0]} (${(best.c*best.b[1]).toFixed(1)}kWh), ${pn}× CE-550W panels`;
-const m=`Hello Cworth Energy, I would like a quotation for a solar system.\nAppliances: ${L.join(", ")}.\nDaily use about ${(E/1000).toFixed(1)}kWh, peak load about ${Math.round(Pk)}W, ${days} backup day(s), ${sun} sun hours.\nSuggested: ${sum}.`;
-R.innerHTML=`<h3>Your suggested system</h3><ul><li>Daily use <b>${(E/1000).toFixed(1)} kWh</b>, peak load <b>${Math.round(Pk)} W</b></li><li>Inverter: <b>${n}× ${v[0]}</b> (${v[2]}V, ${v[1]}W each)</li><li>Battery: <b>${best.c}× ${best.b[0]}</b> = ${(best.c*best.b[1]).toFixed(1)} kWh</li><li>Solar: <b>${pn}× CE-550W</b> = ${(pvw/1000).toFixed(2)} kW</li></ul>${over?"<small>The array is above the inverter PV limit. Ask us about an MPPT controller or more parallel units.</small>":""}${big?"<small>This needs more than one battery bank. Our team will design it with you.</small>":""}<small>Indicative estimate only. Our team confirms the final design.</small><div class="mrow"><a class="btn wa" target="_blank" rel="noopener" href="${wa(m)}">Send this plan on WhatsApp</a><a class="btn" href="${mailRaw("Solar system quotation request",m)}">Email it</a></div>`}
-$("#ap").oninput=plan;plan();filt();tray();
-document.addEventListener("click",e=>{const t=e.target.closest("[data-go]");if(t){filt(t.dataset.go);$("#shop").scrollIntoView()}});
-$("#br").innerHTML=C.branches.map(b=>`<a class="btn call" href="tel:${b[1]}">📞 ${b[0]}: 0${b[1].slice(4)}</a>`).join("");
-if(!C.showPrices)$$(".pn").forEach(e=>e.remove());
+var need=Pk*1.2,n=1,v=INV.filter(function(x){return x[1]>=need})[0];if(!v){v=INV[3];n=Math.ceil(need/12000)}
+var kwh=E/1000*days/.72,lim=v[2]===12?4:6,best=null;BAT[v[2]].forEach(function(b){var c=Math.ceil(kwh/b[1]);if(c<=lim){var w=c*b[1]-kwh;if(!best||w<best.w-.01||(Math.abs(w-best.w)<.01&&c<best.c))best={b:b,c:c,w:w}}});
+var big=false;if(!best){var b=BAT[v[2]][BAT[v[2]].length-1];best={b:b,c:Math.ceil(kwh/b[1])};big=true}
+var pn=Math.ceil(E/(sun*.75)/600);
+var sum=n+"× "+v[0]+", "+best.c+"× "+best.b[0]+" ("+(best.c*best.b[1]).toFixed(1)+"kWh), "+pn+"× CE-600W panels";
+var m="Hello Cworth Energy, I would like a quotation for a solar system.\nAppliances: "+L.join(", ")+".\nDaily use about "+(E/1000).toFixed(1)+"kWh, peak load about "+Math.round(Pk)+"W, "+days+" backup day(s), "+sun+" sun hours.\nSuggested: "+sum+".";
+R.innerHTML='<h3>Your suggested system</h3><ul><li>Daily use <b>'+(E/1000).toFixed(1)+' kWh</b>, peak load <b>'+Math.round(Pk)+' W</b></li><li>Inverter: <b>'+n+'× '+v[0]+'</b> ('+v[2]+'V, '+v[1]+'W each)</li><li>Battery: <b>'+best.c+'× '+best.b[0]+'</b> = '+(best.c*best.b[1]).toFixed(1)+' kWh</li><li>Solar: <b>'+pn+'× CE-600W</b> = '+(pn*0.6).toFixed(1)+' kW</li></ul>'+(big?"<small>This needs more than one battery bank. Our team will design it with you.</small>":"")+'<small>Indicative estimate only. Our team confirms the final design.</small><div style="margin-top:10px"><a class="btn wa" target="_blank" rel="noopener" href="'+wa(m)+'">Send this plan on WhatsApp</a></div>'}
+$("#ap").oninput=plan;plan();
 </script></body></html>
